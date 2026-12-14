@@ -1,0 +1,1667 @@
+@charset "UTF-8";
+
+:root {
+	--rm-black: #101010;
+	--rm-panel: #1c1c1c;
+	--rm-panel-2: #242424;
+	--rm-orange: #ff6b1a;
+	--rm-orange-dark: #d84d08;
+	--rm-white: #ffffff;
+	--rm-muted: #ffffff;
+	--rm-border: #343434;
+}
+
+body:not(.admin-body) {
+	background: var(--rm-black) !important;
+	color: #ffffff !important;
+	font-family: "Poppins", "DM Sans", "Segoe UI", Arial, sans-serif !important;
+}
+
+body:not(.admin-body) main,
+body:not(.admin-body) .section,
+body:not(.admin-body) .signin-main,
+body:not(.admin-body) .auth-main,
+body:not(.admin-body) .cart-page-section,
+body:not(.admin-body) .checkout-section,
+body:not(.admin-body) .menu-category-section,
+body:not(.admin-body) .menu-category-nav,
+body:not(.admin-body) .profile-page,
+body:not(.admin-body) .all-restaurants-section,
+body:not(.admin-body) .restaurants-section,
+body:not(.admin-body) .orders-section,
+body:not(.admin-body) .recovery-main {
+	background: var(--rm-black) !important;
+}
+
+body:not(.admin-body) .app-header {
+	height: 72px;
+	background: rgba(16,16,16,.98) !important;
+	border-bottom: 1px solid #292929 !important;
+	box-shadow: 0 8px 28px rgba(0,0,0,.32) !important;
+}
+
+body:not(.admin-body) .app-header-inner {
+	width: min(1380px, calc(100% - 48px)) !important;
+}
+
+body:not(.admin-body) .app-brand-mark {
+	width: 38px;
+	height: 38px;
+	border: 0;
+	border-radius: 11px;
+	background: var(--rm-orange);
+	color: #fff;
+	font-size: 17px;
+}
+
+body:not(.admin-body) .app-brand-name {
+	color: #fff;
+	font-size: 27px;
+}
+
+body:not(.admin-body) .app-nav a {
+	color: #ffffff !important;
+	font-size: 12px;
+}
+
+body:not(.admin-body) .app-nav a:hover,
+body:not(.admin-body) .app-nav a.active {
+	border-radius: 8px;
+	background: var(--rm-orange) !important;
+	color: #fff !important;
+}
+
+body:not(.admin-body) .app-search {
+	width: clamp(180px, 20vw, 230px);
+	height: 38px;
+	border: 1px solid #3a3a3a;
+	border-radius: 10px;
+	background: #1d1d1d;
+}
+
+body:not(.admin-body) .app-search input {
+	color: #fff;
+	background: transparent;
+}
+
+body:not(.admin-body) .app-search input::placeholder {
+	color: #918b85;
+}
+
+body:not(.admin-body) .app-login-link,
+body:not(.admin-body) .app-signup-link {
+	min-height: 38px;
+	border-radius: 9px;
+	font-size: 12px;
+}
+
+body:not(.admin-body) .app-login-link,
+body:not(.admin-body) .app-login-link:visited,
+body:not(.admin-body) .app-signup-link,
+body:not(.admin-body) .app-signup-link:visited {
+	border: 1px solid var(--rm-orange) !important;
+	background: var(--rm-orange) !important;
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+	box-shadow: 0 8px 18px rgba(255,107,26,.18) !important;
+}
+
+body:not(.admin-body) .app-login-link:hover,
+body:not(.admin-body) .app-login-link:focus,
+body:not(.admin-body) .app-login-link:active,
+body:not(.admin-body) .app-signup-link:hover,
+body:not(.admin-body) .app-signup-link:focus,
+body:not(.admin-body) .app-signup-link:active {
+	border-color: var(--rm-orange-dark) !important;
+	background: var(--rm-orange-dark) !important;
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+}
+
+body:not(.admin-body) .app-account-link,
+body:not(.admin-body) .app-account-link:visited {
+	border: 1px solid #464646 !important;
+	background: #242424 !important;
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+	box-shadow: none !important;
+}
+
+body:not(.admin-body) .app-account-link:hover,
+body:not(.admin-body) .app-account-link:focus,
+body:not(.admin-body) .app-account-link:active {
+	border-color: #ff6b1a !important;
+	background: #242424 !important;
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+}
+
+body:not(.admin-body) .hero,
+body:not(.admin-body) .restaurants-hero,
+body:not(.admin-body) .cart-hero,
+body:not(.admin-body) .checkout-hero,
+body:not(.admin-body) .menu-banner,
+body:not(.admin-body) .orders-hero,
+body:not(.admin-body) .profile-hero,
+body:not(.admin-body) .page-hero {
+	background:
+		radial-gradient(circle at 82% 18%, rgba(255,107,26,.12), transparent 28%),
+		linear-gradient(120deg, #151515 0%, #101010 78%, #24160f 100%) !important;
+	color: #fff !important;
+}
+
+body:not(.admin-body) .hero-inner {
+	min-height: 390px;
+}
+
+body:not(.admin-body) .hero-copy {
+	padding-left: 0;
+}
+
+body:not(.admin-body) .hero h1,
+body:not(.admin-body) .restaurants-hero h1,
+body:not(.admin-body) .cart-hero h1,
+body:not(.admin-body) .checkout-hero h1,
+body:not(.admin-body) .menu-banner h1,
+body:not(.admin-body) .orders-hero h1,
+body:not(.admin-body) .profile-hero h1,
+body:not(.admin-body) .page-hero h1 {
+	color: #fff !important;
+	font-family: "Poppins", "Segoe UI", Arial, sans-serif !important;
+	letter-spacing: -2px;
+}
+
+body:not(.admin-body) .hero h1 span,
+body:not(.admin-body) .orders-hero h1 span {
+	color: var(--rm-orange) !important;
+}
+
+body:not(.admin-body) .hero-description,
+body:not(.admin-body) .restaurants-hero p,
+body:not(.admin-body) .cart-hero p,
+body:not(.admin-body) .checkout-hero p,
+body:not(.admin-body) .menu-banner p,
+body:not(.admin-body) .orders-hero p,
+body:not(.admin-body) .profile-hero p,
+body:not(.admin-body) .page-hero p {
+	color: #ffffff !important;
+}
+
+body:not(.admin-body) .eyebrow,
+body:not(.admin-body) .hero-copy > p:first-of-type {
+	width: fit-content;
+	border: 1px solid #fff;
+	border-radius: 999px;
+	background: #fff !important;
+	color: #c94b0b !important;
+	-webkit-text-fill-color: #c94b0b !important;
+}
+
+body:not(.admin-body) .hero-buttons .hero-order,
+body:not(.admin-body) .button-primary,
+body:not(.admin-body) .btn-primary,
+body:not(.admin-body) .view-menu-button,
+body:not(.admin-body) .proceed-payment-btn,
+body:not(.admin-body) .add-cart-btn,
+body:not(.admin-body) .recovery-primary-btn {
+	border: 1px solid var(--rm-orange) !important;
+	border-radius: 9px !important;
+	background: var(--rm-orange) !important;
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+	box-shadow: 0 8px 18px rgba(255,107,26,.18) !important;
+}
+
+body:not(.admin-body) .text-button,
+body:not(.admin-body) .continue-shopping,
+body:not(.admin-body) .back-link {
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+}
+
+body:not(.admin-body) .cuisine-section,
+body:not(.admin-body) .restaurants-section,
+body:not(.admin-body) .all-restaurants-section,
+body:not(.admin-body) .cart-page-section,
+body:not(.admin-body) .checkout-section,
+body:not(.admin-body) .menu-category-section,
+body:not(.admin-body) .orders-section,
+body:not(.admin-body) .profile-page,
+body:not(.admin-body) .recovery-main {
+	background: var(--rm-black) !important;
+}
+
+body:not(.admin-body) .cuisine-card {
+	border: 1px solid #343434;
+	background: #1c1c1c;
+	color: #fff !important;
+}
+
+body:not(.admin-body) .cuisine-card span,
+body:not(.admin-body) .cuisine-card > span:last-child,
+body:not(.admin-body) .cuisine-card .more-icon {
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+}
+
+body:not(.admin-body) .restaurant-card,
+body:not(.admin-body) .menu-item-card,
+body:not(.admin-body) .cart-item,
+body:not(.admin-body) .order-card,
+body:not(.admin-body) .checkout-card,
+body:not(.admin-body) .order-summary,
+body:not(.admin-body) .profile-card,
+body:not(.admin-body) .profile-section,
+body:not(.admin-body) .content-card,
+body:not(.admin-body) .recovery-card,
+body:not(.admin-body) .signin-card,
+body:not(.admin-body) .signup-card,
+body:not(.admin-body) .auth-card,
+body:not(.admin-body) .cart-restaurant-info,
+body:not(.admin-body) .cart-summary,
+body:not(.admin-body) .empty-cart,
+body:not(.admin-body) .no-orders,
+body:not(.admin-body) .no-menu-items,
+body:not(.admin-body) .delivery-estimate,
+body:not(.admin-body) .secure-information {
+	border: 1px solid var(--rm-border) !important;
+	background: var(--rm-panel) !important;
+	color: #ffffff !important;
+	box-shadow: 0 12px 28px rgba(0,0,0,.30) !important;
+}
+
+body:not(.admin-body) .restaurant-info h3,
+body:not(.admin-body) .menu-item-info h3,
+body:not(.admin-body) .cart-item-details h3,
+body:not(.admin-body) .order-card h3,
+body:not(.admin-body) .checkout-card h2,
+body:not(.admin-body) .summary-heading h2,
+body:not(.admin-body) .profile-card h2,
+body:not(.admin-body) .profile-card h3,
+body:not(.admin-body) .profile-section h2,
+body:not(.admin-body) .profile-section h3,
+body:not(.admin-body) .section-title h2,
+body:not(.admin-body) .recovery-heading h1,
+body:not(.admin-body) .signin-heading h2,
+body:not(.admin-body) .signup-heading h2 {
+	color: #fff !important;
+}
+
+body:not(.admin-body) .restaurant-info p,
+body:not(.admin-body) .menu-item-info > p,
+body:not(.admin-body) .cart-item-details p,
+body:not(.admin-body) .order-card p,
+body:not(.admin-body) .order-payment,
+body:not(.admin-body) .bill-row,
+body:not(.admin-body) .grand-total small,
+body:not(.admin-body) .restaurant-details small,
+body:not(.admin-body) .payment-details small,
+body:not(.admin-body) .order-item-meta,
+body:not(.admin-body) .profile-card p,
+body:not(.admin-body) .profile-section p,
+body:not(.admin-body) .section-title p,
+body:not(.admin-body) .recovery-heading p,
+body:not(.admin-body) .signin-heading p,
+body:not(.admin-body) .signup-heading p,
+body:not(.admin-body) .menu-category-description {
+	color: var(--rm-muted) !important;
+}
+
+body:not(.admin-body) .restaurant-info .restaurant-type,
+body:not(.admin-body) .menu-item-bottom .price,
+body:not(.admin-body) .grand-total > strong,
+body:not(.admin-body) .order-total strong,
+body:not(.admin-body) .cart-item-price,
+body:not(.admin-body) .checkout-card .grand-total strong {
+	color: #ff7a32 !important;
+}
+
+body:not(.admin-body) .restaurant-filter {
+	float: left;
+	width: 210px;
+	border: 1px solid #343434;
+	border-radius: 12px;
+	background: #1c1c1c;
+}
+
+body:not(.admin-body) .restaurant-grid {
+	gap: 18px;
+}
+
+body:not(.admin-body) .all-restaurants-section .restaurant-grid {
+	margin-left: 230px;
+	grid-template-columns: repeat(3, minmax(0,1fr));
+}
+
+body:not(.admin-body) .restaurants-hero {
+	min-height: 235px;
+	padding: 28px 0;
+}
+
+body:not(.admin-body) .restaurants-hero-content {
+	min-height: 150px;
+	display: flex;
+	align-items: center;
+}
+
+body:not(.admin-body) .restaurants-hero h1 {
+	font-size: clamp(38px, 5vw, 52px);
+	line-height: 1.05;
+}
+
+body:not(.admin-body) .restaurant-page-heading {
+	display: flex;
+	align-items: flex-end;
+	justify-content: space-between;
+	margin-bottom: 22px;
+}
+
+body:not(.admin-body) .restaurant-page-heading h2 {
+	color: #fff;
+	font-size: 30px;
+}
+
+body:not(.admin-body) .restaurant-count {
+	border: 1px solid #343434;
+	border-radius: 999px;
+	background: #1c1c1c;
+	color: #ffffff;
+	padding: 10px 16px;
+}
+
+body:not(.admin-body) .restaurant-count span {
+	color: #ffffff !important;
+}
+
+body:not(.admin-body) .restaurant-count strong {
+	color: #ff6b1a;
+}
+
+body:not(.admin-body) .restaurant-filter {
+	padding: 16px 12px;
+}
+
+body:not(.admin-body) .filter-heading {
+	margin-bottom: 12px;
+	color: #fff;
+	font-size: 13px;
+	font-weight: 800;
+}
+
+body:not(.admin-body) .restaurant-card {
+	border-radius: 10px;
+}
+
+body:not(.admin-body) .restaurant-card .restaurant-image-link {
+	height: 190px;
+}
+
+body:not(.admin-body) .restaurant-card .restaurant-image-link img {
+	height: 190px;
+}
+
+body:not(.admin-body) .restaurant-info {
+	padding: 14px;
+}
+
+body:not(.admin-body) .rating-badge,
+body:not(.admin-body) .discount-badge {
+	border-radius: 7px;
+	background: #ff6b1a;
+	color: #fff;
+}
+
+body:not(.admin-body) .view-menu-button,
+body:not(.admin-body) .view-menu {
+	border-radius: 7px;
+	background: #ff6b1a;
+	color: #fff;
+}
+
+body:not(.admin-body) .filter-options {
+	flex-direction: column;
+}
+
+body:not(.admin-body) .filter-chip {
+	width: 100%;
+	border: 0;
+	border-radius: 7px;
+	background: transparent;
+	color: #ffffff;
+	text-align: left;
+}
+
+body:not(.admin-body) .filter-chip.active,
+body:not(.admin-body) .filter-chip:hover {
+	background: #ff6b1a;
+	color: #fff;
+}
+
+body:not(.admin-body) .customer-form input,
+body:not(.admin-body) .customer-form textarea,
+body:not(.admin-body) .signin-form input,
+body:not(.admin-body) .signup-form input,
+body:not(.admin-body) .profile-card input,
+body:not(.admin-body) .profile-card textarea,
+body:not(.admin-body) .recovery-form input,
+body:not(.admin-body) .profile-form input,
+body:not(.admin-body) .profile-form textarea {
+	border: 1px solid #464646 !important;
+	background: #242424 !important;
+	color: #fff !important;
+}
+
+body:not(.admin-body) .customer-form input::placeholder,
+body:not(.admin-body) .customer-form textarea::placeholder,
+body:not(.admin-body) .signin-form input::placeholder,
+body:not(.admin-body) .signup-form input::placeholder,
+body:not(.admin-body) .profile-card input::placeholder,
+body:not(.admin-body) .profile-card textarea::placeholder,
+body:not(.admin-body) .recovery-form input::placeholder {
+	color: #918b85 !important;
+}
+
+body:not(.admin-body) .app-footer,
+body:not(.admin-body) .app-footer .footer-bottom,
+body:not(.admin-body) .footer-bottom {
+	background: #171717 !important;
+	border-top-color: #302e2c !important;
+}
+
+body:not(.admin-body) .app-footer,
+body:not(.admin-body) .app-footer p,
+body:not(.admin-body) .app-footer a,
+body:not(.admin-body) .app-footer h3,
+body:not(.admin-body) .footer-bottom p {
+	color: #ffffff !important;
+}
+
+body:not(.admin-body) .app-footer .footer-column h3,
+body:not(.admin-body) .app-footer-brand .app-brand-name {
+	color: #fff !important;
+}
+
+@media (max-width: 900px) {
+	body:not(.admin-body) .all-restaurants-section .restaurant-grid {
+		margin-left: 0;
+		grid-template-columns: repeat(2, minmax(0,1fr));
+	}
+	body:not(.admin-body) .restaurant-filter {
+		float: none;
+		width: 100%;
+		margin-bottom: 18px;
+	}
+	body:not(.admin-body) .filter-options {
+		flex-direction: row;
+	}
+	body:not(.admin-body) .filter-chip {
+		width: auto;
+		text-align: center;
+	}
+}
+
+@media (max-width: 600px) {
+	body:not(.admin-body) .app-header {
+		height: 68px;
+	}
+	body:not(.admin-body) .all-restaurants-section .restaurant-grid {
+		grid-template-columns: 1fr;
+	}
+	body:not(.admin-body) .hero-inner {
+		min-height: 390px;
+	}
+	body:not(.admin-body) .hero h1 {
+		font-size: 36px;
+	}
+}
+
+/* Exact dark page density */
+body:not(.admin-body) .cart-layout {
+	grid-template-columns: minmax(0, 1.65fr) minmax(300px, .75fr);
+	gap: 22px;
+}
+
+body:not(.admin-body) .cart-page-heading,
+body:not(.admin-body) .orders-heading,
+body:not(.admin-body) .page-heading,
+body:not(.admin-body) .restaurant-page-heading {
+	border-bottom: 0;
+}
+
+body:not(.admin-body) .cart-item,
+body:not(.admin-body) .order-card,
+body:not(.admin-body) .order-item-row,
+body:not(.admin-body) .saved-address-card,
+body:not(.admin-body) .settings-row {
+	border: 1px solid #343434;
+	background: #1c1c1c;
+}
+
+body:not(.admin-body) .order-card-footer,
+body:not(.admin-body) .order-card-header,
+body:not(.admin-body) .order-card-body,
+body:not(.admin-body) .cart-restaurant-info,
+body:not(.admin-body) .order-summary,
+body:not(.admin-body) .price-breakdown,
+body:not(.admin-body) .grand-total,
+body:not(.admin-body) .profile-sidebar,
+body:not(.admin-body) .profile-content {
+	background: transparent;
+}
+
+body:not(.admin-body) .order-card {
+	border-radius: 10px;
+}
+
+body:not(.admin-body) .order-card-header {
+	padding: 16px 18px;
+	border-bottom: 1px solid #343434;
+}
+
+body:not(.admin-body) .order-card-footer {
+	border-top: 1px solid #343434;
+	background: #181818;
+}
+
+body:not(.admin-body) .order-status {
+	border: 0;
+	border-radius: 999px;
+	font-size: 11px;
+}
+
+body:not(.admin-body) .status-delivered,
+body:not(.admin-body) .status-confirmed {
+	background: #ff6b1a;
+	color: #fff;
+}
+
+body:not(.admin-body) .status-pending,
+body:not(.admin-body) .status-preparing,
+body:not(.admin-body) .status-cancelled {
+	background: #343434;
+	color: #ffffff;
+}
+
+body:not(.admin-body) .profile-layout {
+	grid-template-columns: 230px minmax(0,1fr);
+	gap: 22px;
+}
+
+body:not(.admin-body) .profile-sidebar,
+body:not(.admin-body) .profile-user-card,
+body:not(.admin-body) .profile-menu,
+body:not(.admin-body) .profile-content,
+body:not(.admin-body) .content-card {
+	border: 1px solid #343434;
+}
+
+body:not(.admin-body) .profile-user-card,
+body:not(.admin-body) .profile-menu,
+body:not(.admin-body) .profile-content,
+body:not(.admin-body) .content-card {
+	background: #1c1c1c;
+}
+
+body:not(.admin-body) .profile-menu a {
+	color: #ffffff;
+}
+
+body:not(.admin-body) .profile-menu a.active,
+body:not(.admin-body) .profile-menu a:hover {
+	background: #ff6b1a;
+	color: #fff;
+}
+
+body:not(.admin-body) .profile-avatar {
+	border: 3px solid #ff6b1a;
+	background: #242424;
+	color: #fff;
+}
+
+body:not(.admin-body) .checkout-card,
+body:not(.admin-body) .order-summary,
+body:not(.admin-body) .payment-option,
+body:not(.admin-body) .secure-information,
+body:not(.admin-body) .delivery-estimate {
+	border: 1px solid #343434;
+	background: #1c1c1c;
+}
+
+body:not(.admin-body) .payment-option:has(input:checked) {
+	border-color: #ff6b1a;
+	background: #2a211b;
+}
+
+body:not(.admin-body) .payment-icon,
+body:not(.admin-body) .step-number,
+body:not(.admin-body) .order-icon,
+body:not(.admin-body) .restaurant-icon,
+body:not(.admin-body) .restaurant-details > span {
+	background: #2b241f;
+	color: #ff7a32;
+}
+
+body:not(.admin-body) .grand-total,
+body:not(.admin-body) .summary-heading,
+body:not(.admin-body) .restaurant-details,
+body:not(.admin-body) .ordered-items,
+body:not(.admin-body) .price-breakdown,
+body:not(.admin-body) .bill-row {
+	border-color: #343434;
+}
+
+/* Global visible text fix for all customer detail pages */
+body:not(.admin-body) .cart-summary,
+body:not(.admin-body) .cart-summary span,
+body:not(.admin-body) .cart-summary small,
+body:not(.admin-body) .cart-summary p,
+body:not(.admin-body) .cart-summary h2,
+body:not(.admin-body) .cart-summary h3,
+body:not(.admin-body) .order-summary,
+body:not(.admin-body) .order-summary span,
+body:not(.admin-body) .order-summary small,
+body:not(.admin-body) .order-summary p,
+body:not(.admin-body) .order-summary h2,
+body:not(.admin-body) .order-summary h3,
+body:not(.admin-body) .checkout-card,
+body:not(.admin-body) .checkout-card span,
+body:not(.admin-body) .checkout-card small,
+body:not(.admin-body) .checkout-card p,
+body:not(.admin-body) .checkout-card label,
+body:not(.admin-body) .profile-card,
+body:not(.admin-body) .profile-card span,
+body:not(.admin-body) .profile-card small,
+body:not(.admin-body) .profile-card p,
+body:not(.admin-body) .profile-card label,
+body:not(.admin-body) .profile-section,
+body:not(.admin-body) .profile-section span,
+body:not(.admin-body) .profile-section small,
+body:not(.admin-body) .profile-section p,
+body:not(.admin-body) .content-card,
+body:not(.admin-body) .content-card span,
+body:not(.admin-body) .content-card small,
+body:not(.admin-body) .content-card p,
+body:not(.admin-body) .content-card label,
+body:not(.admin-body) .order-card,
+body:not(.admin-body) .order-card span,
+body:not(.admin-body) .order-card small,
+body:not(.admin-body) .order-card p,
+body:not(.admin-body) .order-item-row,
+body:not(.admin-body) .order-item-row span,
+body:not(.admin-body) .order-item-row strong,
+body:not(.admin-body) .menu-item-card,
+body:not(.admin-body) .menu-item-card p,
+body:not(.admin-body) .menu-item-card span,
+body:not(.admin-body) .restaurant-card,
+body:not(.admin-body) .restaurant-card p,
+body:not(.admin-body) .restaurant-card span {
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+body:not(.admin-body) .cart-summary .summary-row span,
+body:not(.admin-body) .cart-summary .summary-heading span,
+body:not(.admin-body) .cart-summary .delivery-info p,
+body:not(.admin-body) .order-summary .bill-row span,
+body:not(.admin-body) .order-summary .summary-kicker,
+body:not(.admin-body) .checkout-card .bill-row span,
+body:not(.admin-body) .checkout-card .grand-total small,
+body:not(.admin-body) .profile-card .member-badge,
+body:not(.admin-body) .profile-section .address-type,
+body:not(.admin-body) .order-card .order-item-meta,
+body:not(.admin-body) .order-card .order-payment span,
+body:not(.admin-body) .order-card .order-restaurant-info p,
+body:not(.admin-body) .menu-item-card .menu-category-description,
+body:not(.admin-body) .menu-item-card > p {
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+body:not(.admin-body) .cart-summary strong,
+body:not(.admin-body) .order-summary strong,
+body:not(.admin-body) .checkout-card strong,
+body:not(.admin-body) .grand-total strong,
+body:not(.admin-body) .summary-total strong,
+body:not(.admin-body) .profile-card strong,
+body:not(.admin-body) .profile-section strong,
+body:not(.admin-body) .order-card strong,
+body:not(.admin-body) .order-total strong,
+body:not(.admin-body) .menu-item-bottom .price {
+	color: #ff7a32 !important;
+	-webkit-text-fill-color: #ff7a32 !important;
+}
+
+body:not(.admin-body) .cart-summary .summary-heading h2,
+body:not(.admin-body) .cart-summary .summary-heading span,
+body:not(.admin-body) .cart-summary .delivery-info h3,
+body:not(.admin-body) .cart-summary .delivery-info p,
+body:not(.admin-body) .order-summary h2,
+body:not(.admin-body) .order-summary h3,
+body:not(.admin-body) .bill-row strong,
+body:not(.admin-body) .discount-row strong {
+	opacity: 1 !important;
+}
+
+/* Final customer-page layout and contrast hardening */
+body:not(.admin-body) .restaurant-bottom-banner,
+body:not(.admin-body) .bottom-banner-content,
+body:not(.admin-body) .menu-bottom,
+body:not(.admin-body) .menu-bottom-content,
+body:not(.admin-body) .cart-benefits,
+body:not(.admin-body) .cart-benefits-grid {
+	background: #101010 !important;
+	border-color: #343434 !important;
+	color: #ffffff !important;
+}
+
+body:not(.admin-body) .bottom-banner-content,
+body:not(.admin-body) .menu-bottom-content {
+	border: 1px solid #343434;
+	border-radius: 14px;
+	padding: 24px;
+}
+
+body:not(.admin-body) .bottom-banner-content h2,
+body:not(.admin-body) .bottom-banner-content p,
+body:not(.admin-body) .menu-bottom-content h2,
+body:not(.admin-body) .menu-bottom-content p,
+body:not(.admin-body) .cart-benefit h3,
+body:not(.admin-body) .cart-benefit p {
+	background: transparent !important;
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+body:not(.admin-body) .bottom-banner-content p,
+body:not(.admin-body) .menu-bottom-content p,
+body:not(.admin-body) .cart-benefit p {
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+body:not(.admin-body) .bottom-banner-content .banner-button,
+body:not(.admin-body) .menu-bottom-content .button,
+body:not(.admin-body) .button-primary {
+	border: 1px solid #ff6b1a !important;
+	background: #ff6b1a !important;
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+}
+
+body:not(.admin-body) .order-filters,
+body:not(.admin-body) .filter-chips {
+	display: flex !important;
+	flex-flow: row wrap !important;
+	align-items: center;
+	gap: 8px;
+	white-space: normal;
+}
+
+body:not(.admin-body) .order-filters .filter-chip,
+body:not(.admin-body) .filter-chips .filter-chip {
+	width: auto !important;
+	min-width: 96px;
+	min-height: 40px;
+	display: inline-flex !important;
+	align-items: center;
+	justify-content: center;
+	border-radius: 999px;
+}
+
+body:not(.admin-body) .auth-card,
+body:not(.admin-body) .signin-card,
+body:not(.admin-body) .signup-card,
+body:not(.admin-body) .recovery-card {
+	border: 1px solid #343434 !important;
+	background: #1c1c1c !important;
+	box-shadow: 0 18px 45px rgba(0,0,0,.32) !important;
+}
+
+body:not(.admin-body) .auth-card input,
+body:not(.admin-body) .signin-card input,
+body:not(.admin-body) .signup-card input,
+body:not(.admin-body) .recovery-card input {
+	border: 1px solid #464646 !important;
+	background: #242424 !important;
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+}
+
+body:not(.admin-body) .auth-card input::placeholder,
+body:not(.admin-body) .signin-card input::placeholder,
+body:not(.admin-body) .signup-card input::placeholder,
+body:not(.admin-body) .recovery-card input::placeholder {
+	color: #918b85 !important;
+	-webkit-text-fill-color: #918b85 !important;
+}
+
+body:not(.admin-body) .auth-heading h2,
+body:not(.admin-body) .signin-heading h2,
+body:not(.admin-body) .signup-heading h2,
+body:not(.admin-body) .recovery-heading h1,
+body:not(.admin-body) .auth-heading p,
+body:not(.admin-body) .signin-heading p,
+body:not(.admin-body) .signup-heading p,
+body:not(.admin-body) .recovery-heading p {
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+@media (max-width: 650px) {
+	body:not(.admin-body) .app-header-inner {
+		width: calc(100% - 24px) !important;
+	}
+
+	body:not(.admin-body) .app-header-content {
+		width: calc(100% - 24px) !important;
+		max-height: calc(100vh - 78px);
+		overflow-y: auto;
+	}
+
+	body:not(.admin-body) .cart-layout,
+	body:not(.admin-body) .checkout-layout,
+	body:not(.admin-body) #checkoutForm,
+	body:not(.admin-body) .profile-layout {
+		grid-template-columns: 1fr !important;
+	}
+
+	body:not(.admin-body) .cart-items-section,
+	body:not(.admin-body) .cart-summary,
+	body:not(.admin-body) .checkout-left,
+	body:not(.admin-body) .checkout-right,
+	body:not(.admin-body) .profile-sidebar,
+	body:not(.admin-body) .profile-content {
+		width: 100% !important;
+		min-width: 0;
+	}
+
+	body:not(.admin-body) .order-filters,
+	body:not(.admin-body) .filter-chips {
+		display: grid !important;
+		grid-template-columns: repeat(2, minmax(0,1fr)) !important;
+	}
+
+	body:not(.admin-body) .order-filters .filter-chip,
+	body:not(.admin-body) .filter-chips .filter-chip {
+		width: 100% !important;
+	}
+
+	body:not(.admin-body) .bottom-banner-content,
+	body:not(.admin-body) .menu-bottom-content {
+	padding: 20px 16px;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 16px;
+	}
+}
+
+/* Final legacy override: every visible customer component */
+body:not(.admin-body) .cart-benefit,
+body:not(.admin-body) .cart-benefit *,
+body:not(.admin-body) .menu-bottom,
+body:not(.admin-body) .menu-bottom *,
+body:not(.admin-body) .restaurant-bottom,
+body:not(.admin-body) .restaurant-bottom *,
+body:not(.admin-body) .explore-more,
+body:not(.admin-body) .explore-more * {
+	background: #101010 !important;
+	color: #ffffff !important;
+}
+
+body:not(.admin-body) .menu-bottom .button,
+body:not(.admin-body) .restaurant-bottom .button,
+body:not(.admin-body) .explore-more .button,
+body:not(.admin-body) .cart-benefit h3,
+body:not(.admin-body) .cart-benefit p {
+	background: #ff6b1a !important;
+	color: #fff !important;
+}
+
+body:not(.admin-body) .cart-benefit p,
+body:not(.admin-body) .menu-bottom p,
+body:not(.admin-body) .restaurant-bottom p,
+body:not(.admin-body) .explore-more p {
+	background: transparent !important;
+	color: #ffffff !important;
+}
+
+body:not(.admin-body) .cart-benefit h3,
+body:not(.admin-body) .menu-bottom h2,
+body:not(.admin-body) .restaurant-bottom h2,
+body:not(.admin-body) .explore-more h2 {
+	background: transparent !important;
+	color: #fff !important;
+}
+
+/* Complete dark-text readability pass */
+body:not(.admin-body) .app-header.is-open .app-header-content,
+body:not(.admin-body) .app-header-content {
+	background: #171717 !important;
+	border-color: #343434 !important;
+}
+
+body:not(.admin-body) .app-header.is-open .app-nav a,
+body:not(.admin-body) .app-header.is-open .app-login-link,
+body:not(.admin-body) .app-header.is-open .app-signup-link {
+	color: #fff !important;
+}
+
+body:not(.admin-body) .app-menu-toggle {
+	border-color: #3a3a3a !important;
+	background: #1c1c1c !important;
+	color: #fff !important;
+}
+
+/* Mobile account/navigation drawer */
+body:not(.admin-body) .app-header-content {
+	color: #fff;
+}
+
+body:not(.admin-body) .app-header.is-open .app-header-content {
+	border: 1px solid #343434;
+	background: #171717 !important;
+	box-shadow: 0 18px 40px rgba(0,0,0,.48);
+}
+
+body:not(.admin-body) .app-header.is-open .app-nav a,
+body:not(.admin-body) .app-header.is-open .app-login-link,
+body:not(.admin-body) .app-header.is-open .app-signup-link {
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+body:not(.admin-body) .app-header.is-open .app-nav a.active {
+	border: 1px solid #ff6b1a;
+	background: #ff6b1a !important;
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+}
+
+body:not(.admin-body) .app-header.is-open .app-search {
+	border: 1px solid #464646;
+	background: #242424;
+}
+
+body:not(.admin-body) .app-header.is-open .app-search input {
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+}
+
+body:not(.admin-body) .app-header.is-open .app-search input::placeholder {
+	color: #aaa69f !important;
+	-webkit-text-fill-color: #aaa69f !important;
+}
+
+body:not(.admin-body) .app-header.is-open .app-login-link:not(.app-account-link),
+body:not(.admin-body) .app-header.is-open .app-signup-link {
+	border: 1px solid #ff6b1a !important;
+	background: #ff6b1a !important;
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+}
+
+body:not(.admin-body) .app-header.is-open .app-account-link {
+	border: 1px solid #464646 !important;
+	background: #242424 !important;
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+}
+
+/* Profile and account pages */
+body:not(.admin-body) .page-container,
+body:not(.admin-body) .profile-layout,
+body:not(.admin-body) .profile-content,
+body:not(.admin-body) .profile-sidebar {
+	background: #101010 !important;
+}
+
+body:not(.admin-body) .page-container {
+	width: min(1180px, calc(100% - 48px));
+	padding: 38px 0 60px;
+}
+
+body:not(.admin-body) .page-heading {
+	margin-bottom: 22px;
+	color: #fff;
+}
+
+body:not(.admin-body) .page-heading h1,
+body:not(.admin-body) .page-heading p,
+body:not(.admin-body) .profile-sidebar h2,
+body:not(.admin-body) .profile-sidebar p,
+body:not(.admin-body) .profile-sidebar a,
+body:not(.admin-body) .profile-content h2,
+body:not(.admin-body) .profile-content h3,
+body:not(.admin-body) .profile-content p,
+body:not(.admin-body) .profile-content label,
+body:not(.admin-body) .profile-content span {
+	color: #ffffff !important;
+}
+
+body:not(.admin-body) .profile-user-card,
+body:not(.admin-body) .profile-menu,
+body:not(.admin-body) .content-card,
+body:not(.admin-body) .saved-address-card,
+body:not(.admin-body) .settings-row {
+	border: 1px solid #343434 !important;
+	background: #1c1c1c !important;
+	box-shadow: 0 12px 28px rgba(0,0,0,.26) !important;
+}
+
+body:not(.admin-body) .profile-menu a {
+	border-radius: 8px;
+	color: #ffffff !important;
+}
+
+body:not(.admin-body) .profile-menu a.active,
+body:not(.admin-body) .profile-menu a:hover {
+	background: #ff6b1a !important;
+	color: #fff !important;
+}
+
+body:not(.admin-body) .profile-avatar {
+	border: 3px solid #ff6b1a;
+	background: #242424;
+	color: #fff;
+}
+
+body:not(.admin-body) .member-badge,
+body:not(.admin-body) .address-type {
+	background: #2b241f;
+	color: #ff7a32 !important;
+}
+
+body:not(.admin-body) .profile-content input,
+body:not(.admin-body) .profile-content textarea,
+body:not(.admin-body) .profile-content select {
+	border: 1px solid #464646 !important;
+	background: #242424 !important;
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+}
+
+body:not(.admin-body) .profile-content input::placeholder,
+body:not(.admin-body) .profile-content textarea::placeholder {
+	color: #918b85 !important;
+	-webkit-text-fill-color: #918b85 !important;
+}
+
+body:not(.admin-body) .profile-content .btn-primary,
+body:not(.admin-body) .profile-content .btn-edit,
+body:not(.admin-body) .profile-content .btn-danger,
+body:not(.admin-body) .profile-content .btn-outline {
+	border: 1px solid #ff6b1a !important;
+	border-radius: 9px;
+	background: #ff6b1a !important;
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+}
+
+body:not(.admin-body) .cart-benefits,
+body:not(.admin-body) .cart-benefits-grid,
+body:not(.admin-body) .cart-benefit,
+body:not(.admin-body) .menu-bottom,
+body:not(.admin-body) .menu-bottom-content,
+body:not(.admin-body) .restaurants-bottom,
+body:not(.admin-body) .bottom-section,
+body:not(.admin-body) .explore-more,
+body:not(.admin-body) .explore-more-section,
+body:not(.admin-body) .restaurant-bottom,
+body:not(.admin-body) .restaurant-bottom-content {
+	background: #101010 !important;
+	color: #ffffff !important;
+	border-color: #343434 !important;
+}
+
+body:not(.admin-body) .cart-benefit,
+body:not(.admin-body) .cart-benefit p,
+body:not(.admin-body) .cart-benefit h3,
+body:not(.admin-body) .menu-bottom h2,
+body:not(.admin-body) .menu-bottom p,
+body:not(.admin-body) .explore-more h2,
+body:not(.admin-body) .explore-more p,
+body:not(.admin-body) .restaurant-bottom h2,
+body:not(.admin-body) .restaurant-bottom p {
+	color: #ffffff !important;
+}
+
+body:not(.admin-body) .delivery-info,
+body:not(.admin-body) .delivery-info p,
+body:not(.admin-body) .delivery-info h3,
+body:not(.admin-body) .cart-summary,
+body:not(.admin-body) .cart-summary *,
+body:not(.admin-body) .order-summary,
+body:not(.admin-body) .order-summary *,
+body:not(.admin-body) .checkout-card,
+body:not(.admin-body) .checkout-card *,
+body:not(.admin-body) .profile-card,
+body:not(.admin-body) .profile-card *,
+body:not(.admin-body) .profile-section,
+body:not(.admin-body) .profile-section *,
+body:not(.admin-body) .content-card,
+body:not(.admin-body) .content-card * {
+	text-shadow: none;
+}
+
+body:not(.admin-body) .delivery-info {
+	border: 1px solid #343434;
+	background: #242424 !important;
+}
+
+body:not(.admin-body) .delivery-info h3,
+body:not(.admin-body) .delivery-info p,
+body:not(.admin-body) .summary-row,
+body:not(.admin-body) .summary-row span,
+body:not(.admin-body) .summary-total,
+body:not(.admin-body) .summary-total span,
+body:not(.admin-body) .bill-row,
+body:not(.admin-body) .bill-row span,
+body:not(.admin-body) .grand-total,
+body:not(.admin-body) .grand-total span,
+body:not(.admin-body) .grand-total small,
+body:not(.admin-body) .restaurant-details,
+body:not(.admin-body) .restaurant-details strong,
+body:not(.admin-body) .restaurant-details small,
+body:not(.admin-body) .payment-details,
+body:not(.admin-body) .payment-details strong,
+body:not(.admin-body) .payment-details small,
+body:not(.admin-body) .ordered-item,
+body:not(.admin-body) .ordered-item strong,
+body:not(.admin-body) .ordered-item small {
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+body:not(.admin-body) .summary-total strong,
+body:not(.admin-body) .grand-total strong,
+body:not(.admin-body) .bill-row strong,
+body:not(.admin-body) .ordered-item > strong,
+body:not(.admin-body) .checkout-card .grand-total strong {
+	color: #ff7a32 !important;
+	-webkit-text-fill-color: #ff7a32 !important;
+}
+
+body:not(.admin-body) .customer-form input,
+body:not(.admin-body) .customer-form textarea,
+body:not(.admin-body) .checkout-card input,
+body:not(.admin-body) .checkout-card textarea,
+body:not(.admin-body) .profile-card input,
+body:not(.admin-body) .profile-card textarea,
+body:not(.admin-body) .profile-form input,
+body:not(.admin-body) .profile-form textarea,
+body:not(.admin-body) .signin-card input,
+body:not(.admin-body) .signup-card input,
+body:not(.admin-body) .recovery-card input {
+	border: 1px solid #4a4a4a !important;
+	background: #242424 !important;
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+}
+
+body:not(.admin-body) .customer-form input::placeholder,
+body:not(.admin-body) .customer-form textarea::placeholder,
+body:not(.admin-body) .checkout-card input::placeholder,
+body:not(.admin-body) .checkout-card textarea::placeholder,
+body:not(.admin-body) .profile-card input::placeholder,
+body:not(.admin-body) .profile-card textarea::placeholder,
+body:not(.admin-body) .signin-card input::placeholder,
+body:not(.admin-body) .signup-card input::placeholder,
+body:not(.admin-body) .recovery-card input::placeholder {
+	color: #918b85 !important;
+	-webkit-text-fill-color: #918b85 !important;
+}
+
+body:not(.admin-body) .payment-option {
+	border: 1px solid #3a3a3a;
+	background: #242424;
+	color: #ffffff;
+}
+
+body:not(.admin-body) .payment-option:has(input:checked) {
+	border: 1px solid #ff6b1a;
+	background: #2a211b;
+}
+
+body:not(.admin-body) .payment-details strong {
+	color: #fff !important;
+}
+
+body:not(.admin-body) .payment-details small,
+body:not(.admin-body) .secure-information p,
+body:not(.admin-body) .delivery-estimate p {
+	color: #ffffff !important;
+}
+
+/* Final text normalization across every customer page */
+body:not(.admin-body) h1,
+body:not(.admin-body) h2,
+body:not(.admin-body) h3,
+body:not(.admin-body) h4,
+body:not(.admin-body) th,
+body:not(.admin-body) td,
+body:not(.admin-body) dt,
+body:not(.admin-body) dd,
+body:not(.admin-body) label,
+body:not(.admin-body) legend {
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+body:not(.admin-body) p,
+body:not(.admin-body) small,
+body:not(.admin-body) .muted,
+body:not(.admin-body) .section-description,
+body:not(.admin-body) .section-heading p,
+body:not(.admin-body) .menu-category-description,
+body:not(.admin-body) .checkout-card p,
+body:not(.admin-body) .checkout-card small,
+body:not(.admin-body) .checkout-card .bill-row span,
+body:not(.admin-body) .order-summary p,
+body:not(.admin-body) .order-summary small,
+body:not(.admin-body) .cart-summary p,
+body:not(.admin-body) .cart-summary small,
+body:not(.admin-body) .cart-summary .summary-row span,
+body:not(.admin-body) .delivery-info p,
+body:not(.admin-body) .delivery-estimate p,
+body:not(.admin-body) .secure-information p,
+body:not(.admin-body) .payment-details small,
+body:not(.admin-body) .restaurant-details small,
+body:not(.admin-body) .grand-total small,
+body:not(.admin-body) .payment-note,
+body:not(.admin-body) .order-payment,
+body:not(.admin-body) .order-payment span,
+body:not(.admin-body) .order-item-meta,
+body:not(.admin-body) .order-total span,
+body:not(.admin-body) .profile-card p,
+body:not(.admin-body) .profile-section p,
+body:not(.admin-body) .content-card p,
+body:not(.admin-body) .address-info p,
+body:not(.admin-body) .settings-row p,
+body:not(.admin-body) .signin-heading p,
+body:not(.admin-body) .signup-heading p,
+body:not(.admin-body) .auth-heading p,
+body:not(.admin-body) .recovery-heading p,
+body:not(.admin-body) .recovery-help {
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+body:not(.admin-body) .price,
+body:not(.admin-body) .menu-item-bottom .price,
+body:not(.admin-body) .cart-item-price,
+body:not(.admin-body) .cart-total,
+body:not(.admin-body) .grand-total > strong,
+body:not(.admin-body) .summary-total strong,
+body:not(.admin-body) .order-total strong,
+body:not(.admin-body) .bill-row strong,
+body:not(.admin-body) .discount-row strong,
+body:not(.admin-body) .restaurant-rating,
+body:not(.admin-body) .rating-badge {
+	color: #ff7a32 !important;
+	-webkit-text-fill-color: #ff7a32 !important;
+}
+
+body:not(.admin-body) .cart-summary .summary-row,
+body:not(.admin-body) .cart-summary .summary-row span,
+body:not(.admin-body) .checkout-card .bill-row,
+body:not(.admin-body) .checkout-card .bill-row span,
+body:not(.admin-body) .checkout-card .grand-total span,
+body:not(.admin-body) .checkout-card .grand-total div span,
+body:not(.admin-body) .profile-card .member-badge,
+body:not(.admin-body) .profile-card .address-type,
+body:not(.admin-body) .order-card .order-status,
+body:not(.admin-body) .order-card .order-payment strong,
+body:not(.admin-body) .order-card .order-item-name,
+body:not(.admin-body) .order-card .order-item-meta,
+body:not(.admin-body) .menu-item-card h3,
+body:not(.admin-body) .menu-item-card p,
+body:not(.admin-body) .restaurant-card h3,
+body:not(.admin-body) .restaurant-card p,
+body:not(.admin-body) .restaurant-card span {
+	opacity: 1 !important;
+}
+
+/* Absolute final customer and form fixes */
+body:not(.admin-body) input,
+body:not(.admin-body) textarea,
+body:not(.admin-body) select {
+	color: #29231f !important;
+	-webkit-text-fill-color: #29231f !important;
+	caret-color: #ff6b1a !important;
+}
+
+body:not(.admin-body) input[type="search"],
+body:not(.admin-body) input[type="email"],
+body:not(.admin-body) input[type="password"],
+body:not(.admin-body) input[type="text"],
+body:not(.admin-body) input[type="tel"],
+body:not(.admin-body) input[type="number"],
+body:not(.admin-body) textarea,
+body:not(.admin-body) select,
+body:not(.admin-body) .signin-card input,
+body:not(.admin-body) .signup-card input,
+body:not(.admin-body) .auth-card input,
+body:not(.admin-body) .recovery-card input {
+	color: #29231f !important;
+	-webkit-text-fill-color: #29231f !important;
+}
+
+body:not(.admin-body) input:-webkit-autofill,
+body:not(.admin-body) input:-webkit-autofill:hover,
+body:not(.admin-body) input:-webkit-autofill:focus,
+body:not(.admin-body) textarea:-webkit-autofill,
+body:not(.admin-body) select:-webkit-autofill {
+	-webkit-text-fill-color: #29231f !important;
+	caret-color: #29231f !important;
+	-webkit-box-shadow: 0 0 0 1000px #fffdfa inset !important;
+	box-shadow: 0 0 0 1000px #fffdfa inset !important;
+}
+
+body:not(.admin-body) .signin-card input,
+body:not(.admin-body) .signup-card input,
+body:not(.admin-body) .auth-card input,
+body:not(.admin-body) .recovery-card input,
+body:not(.admin-body) .customer-form input,
+body:not(.admin-body) .customer-form textarea,
+body:not(.admin-body) .checkout-card input,
+body:not(.admin-body) .checkout-card textarea,
+body:not(.admin-body) .profile-card input,
+body:not(.admin-body) .profile-card textarea,
+body:not(.admin-body) .profile-form input,
+body:not(.admin-body) .profile-form textarea {
+	background: #fff !important;
+	color: #29231f !important;
+	-webkit-text-fill-color: #29231f !important;
+}
+
+body:not(.admin-body) .signin-card input:-webkit-autofill,
+body:not(.admin-body) .signup-card input:-webkit-autofill,
+body:not(.admin-body) .auth-card input:-webkit-autofill,
+body:not(.admin-body) .recovery-card input:-webkit-autofill,
+body:not(.admin-body) .customer-form input:-webkit-autofill,
+body:not(.admin-body) .checkout-card input:-webkit-autofill,
+body:not(.admin-body) .profile-card input:-webkit-autofill,
+body:not(.admin-body) .profile-form input:-webkit-autofill {
+	-webkit-text-fill-color: #29231f !important;
+	-webkit-box-shadow: 0 0 0 1000px #fff inset !important;
+	box-shadow: 0 0 0 1000px #fff inset !important;
+}
+
+body:not(.admin-body) .app-search input,
+body:not(.admin-body) .app-search input:-webkit-autofill {
+	background: #242424 !important;
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+	-webkit-box-shadow: 0 0 0 1000px #242424 inset !important;
+	box-shadow: 0 0 0 1000px #242424 inset !important;
+}
+
+body:not(.admin-body) .restaurant-bottom-banner,
+body:not(.admin-body) .bottom-banner-content,
+body:not(.admin-body) .menu-bottom,
+body:not(.admin-body) .menu-bottom-content,
+body:not(.admin-body) .cart-benefits,
+body:not(.admin-body) .cart-benefits-grid {
+	background: #101010 !important;
+	color: #ffffff !important;
+}
+
+body:not(.admin-body) .restaurant-bottom-banner .bottom-banner-content,
+body:not(.admin-body) .menu-bottom .menu-bottom-content {
+	border: 1px solid #343434 !important;
+	border-radius: 14px;
+	background: #1c1c1c !important;
+}
+
+body:not(.admin-body) .restaurant-bottom-banner h2,
+body:not(.admin-body) .restaurant-bottom-banner p,
+body:not(.admin-body) .menu-bottom h2,
+body:not(.admin-body) .menu-bottom p,
+body:not(.admin-body) .cart-benefit h3,
+body:not(.admin-body) .cart-benefit p {
+	background: transparent !important;
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+body:not(.admin-body) .restaurant-bottom-banner p,
+body:not(.admin-body) .menu-bottom p,
+body:not(.admin-body) .cart-benefit p {
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+body:not(.admin-body) .restaurant-bottom-banner .banner-button,
+body:not(.admin-body) .menu-bottom .button,
+body:not(.admin-body) .cart-benefit {
+	border: 0;
+	background: #1c1c1c !important;
+	color: #ffffff !important;
+}
+
+body:not(.admin-body) .restaurant-bottom-banner .banner-button,
+body:not(.admin-body) .menu-bottom .button {
+	border: 1px solid #ff6b1a !important;
+	background: #ff6b1a !important;
+	color: #fff !important;
+	-webkit-text-fill-color: #fff !important;
+}
+
+body:not(.admin-body) .order-filters,
+body:not(.admin-body) .filter-chips {
+	display: flex !important;
+	flex-direction: row !important;
+	align-items: center;
+	justify-content: flex-start;
+	flex-wrap: nowrap !important;
+	gap: 8px;
+	overflow-x: auto;
+}
+
+body:not(.admin-body) .order-filters .filter-chip,
+body:not(.admin-body) .filter-chips .filter-chip {
+	width: auto !important;
+	min-width: 96px;
+	flex: 0 0 auto;
+}
+
+body:not(.admin-body) .cart-layout,
+body:not(.admin-body) .checkout-layout,
+body:not(.admin-body) #checkoutForm {
+	overflow: visible;
+}
+
+@media (max-width: 650px) {
+	body:not(.admin-body) .cart-layout,
+	body:not(.admin-body) .checkout-layout,
+	body:not(.admin-body) #checkoutForm,
+	body:not(.admin-body) .profile-layout {
+		grid-template-columns: 1fr !important;
+	}
+
+	body:not(.admin-body) .cart-items-section,
+	body:not(.admin-body) .cart-summary,
+	body:not(.admin-body) .checkout-left,
+	body:not(.admin-body) .checkout-right,
+	body:not(.admin-body) .profile-sidebar,
+	body:not(.admin-body) .profile-content {
+		width: 100% !important;
+		min-width: 0;
+	}
+
+	body:not(.admin-body) .order-filters,
+	body:not(.admin-body) .filter-chips {
+		overflow-x: auto;
+	}
+}
+
+/* Home benefits bar, tag pills, breadcrumbs, empty states, and confirmation tracking */
+body:not(.admin-body) .benefits-section {
+	background: var(--rm-black) !important;
+}
+
+body:not(.admin-body) .benefits-bar {
+	border: 1px solid #343434 !important;
+	background: #1c1c1c !important;
+	box-shadow: 0 12px 28px rgba(0,0,0,.30) !important;
+}
+
+body:not(.admin-body) .benefit-item h3,
+body:not(.admin-body) .benefit-item p {
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+body:not(.admin-body) .tag-row span {
+	border: 1px solid #4a392e !important;
+	background: #2b241f !important;
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+body:not(.admin-body) .no-restaurants,
+body:not(.admin-body) .tracking-card {
+	border: 1px solid #343434 !important;
+	background: #1c1c1c !important;
+	color: #ffffff !important;
+}
+
+body:not(.admin-body) .info-box {
+	border: 1px solid #343434 !important;
+	background: #242424 !important;
+	color: #ffffff !important;
+}
+
+body:not(.admin-body) .tracking-icon,
+body:not(.admin-body) .recovery-step:not(.active):not(.complete) {
+	border-color: #464646 !important;
+	background: #242424 !important;
+	color: #ffffff !important;
+}
+
+body:not(.admin-body) .breadcrumb,
+body:not(.admin-body) .breadcrumb a,
+body:not(.admin-body) .breadcrumb span,
+body:not(.admin-body) .cart-breadcrumb,
+body:not(.admin-body) .cart-breadcrumb a,
+body:not(.admin-body) .cart-breadcrumb span,
+body:not(.admin-body) .menu-breadcrumb,
+body:not(.admin-body) .menu-breadcrumb a,
+body:not(.admin-body) .menu-breadcrumb span,
+body:not(.admin-body) .no-restaurants h3,
+body:not(.admin-body) .no-restaurants p,
+body:not(.admin-body) .empty-cart span,
+body:not(.admin-body) .no-orders span,
+body:not(.admin-body) .no-menu-items span,
+body:not(.admin-body) .info-box span,
+body:not(.admin-body) .info-box strong,
+body:not(.admin-body) .tracking-description,
+body:not(.admin-body) .tracking-text strong,
+body:not(.admin-body) .tracking-text small,
+body:not(.admin-body) .success-message,
+body:not(.admin-body) .total-row span,
+body:not(.admin-body) .restaurant-count,
+body:not(.admin-body) .restaurant-count span,
+body:not(.admin-body) .cuisine-card,
+body:not(.admin-body) .cuisine-card span,
+body:not(.admin-body) .cuisine-card > span:last-child,
+body:not(.admin-body) .cuisine-card .more-icon,
+body:not(.admin-body) .app-search-empty {
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+/* Profile buttons (Edit Address, Change Password, Cancel) */
+body:not(.admin-body) .profile-content .btn-primary,
+body:not(.admin-body) .profile-content .btn-edit,
+body:not(.admin-body) .profile-content .btn-danger,
+body:not(.admin-body) .profile-content .btn-outline,
+body:not(.admin-body) .btn-edit,
+body:not(.admin-body) .btn-edit:visited,
+body:not(.admin-body) .btn-outline,
+body:not(.admin-body) .btn-outline:visited {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 11px 20px !important;
+	border: 1px solid #ff6b1a !important;
+	border-radius: 8px !important;
+	background: #ff6b1a !important;
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+	font-family: inherit;
+	font-size: 13px !important;
+	font-weight: 700 !important;
+	line-height: 1.2;
+	text-decoration: none !important;
+	white-space: nowrap;
+	transition: 0.25s;
+}
+
+body:not(.admin-body) .profile-content .btn-primary:hover,
+body:not(.admin-body) .profile-content .btn-edit:hover,
+body:not(.admin-body) .profile-content .btn-danger:hover,
+body:not(.admin-body) .profile-content .btn-outline:hover,
+body:not(.admin-body) .btn-edit:hover,
+body:not(.admin-body) .btn-edit:focus,
+body:not(.admin-body) .btn-outline:hover,
+body:not(.admin-body) .btn-outline:focus {
+	border-color: #d84d08 !important;
+	background: #d84d08 !important;
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+	transform: translateY(-1px);
+}
+
+body:not(.admin-body) .address-container {
+	border: 1px solid #343434 !important;
+	background: #1c1c1c !important;
+	color: #ffffff !important;
+	box-shadow: 0 16px 36px rgba(0, 0, 0, 0.32) !important;
+}
+
+body:not(.admin-body) .address-container h1,
+body:not(.admin-body) .address-container p,
+body:not(.admin-body) .address-container label {
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+body:not(.admin-body) .address-container textarea {
+	border: 1px solid #464646 !important;
+	background: #fff !important;
+	color: #29231f !important;
+	-webkit-text-fill-color: #29231f !important;
+}
+
+body:not(.admin-body) .save-address,
+body:not(.admin-body) .save-address:visited {
+	border: 1px solid #ff6b1a !important;
+	background: #ff6b1a !important;
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+body:not(.admin-body) .save-address:hover,
+body:not(.admin-body) .save-address:focus {
+	border-color: #d84d08 !important;
+	background: #d84d08 !important;
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+body:not(.admin-body) .cancel-address,
+body:not(.admin-body) .cancel-address:visited {
+	border: 1px solid #ff6b1a !important;
+	background: #2b241f !important;
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}
+
+body:not(.admin-body) .cancel-address:hover,
+body:not(.admin-body) .cancel-address:focus {
+	border-color: #ff6b1a !important;
+	background: #ff6b1a !important;
+	color: #ffffff !important;
+	-webkit-text-fill-color: #ffffff !important;
+}

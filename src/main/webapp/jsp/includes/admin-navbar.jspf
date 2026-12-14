@@ -1,0 +1,24 @@
+
+<header class="admin-navbar">
+
+    <div class="admin-navbar-title">
+        <h2>Admin Panel</h2>
+        <p>Manage your TastUp application</p>
+    </div>
+
+    <div class="admin-navbar-user">
+        <span>
+            Welcome, 
+            <strong>
+                <%= session.getAttribute("user") != null
+                    ? ((com.model.User)session.getAttribute("user")).getName()
+                    : "Admin" %>
+            </strong>
+        </span>
+
+        <a href="<%=request.getContextPath()%>/jsp/admin/admin-profile.jsp">
+            Profile
+        </a>
+    </div>
+
+</header>

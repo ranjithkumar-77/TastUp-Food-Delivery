@@ -1,0 +1,2461 @@
+
+/* =========================================================
+   FOODIE - SHARED CSS FOR INDEX.JSP AND RESTAURANTS.JSP
+   File: src/main/webapp/css/style.css
+   ========================================================= */
+
+:root {
+    --orange: #ff690d;
+    --orange-dark: #e95600;
+    --orange-light: #fff0df;
+    --cream: #fff8ef;
+    --cream-deep: #ffedda;
+    --text: #24211f;
+    --muted: #77716c;
+    --white: #ffffff;
+    --dark: #202020;
+    --border: #f2e4d6;
+    --shadow: 0 8px 24px rgba(74, 43, 18, 0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    color: var(--text);
+    background: #fffdfb;
+    line-height: 1.5;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.container {
+    width: min(1380px, calc(100% - 9%));
+    margin: 0 auto;
+}
+
+/* ================= HEADER ================= */
+
+.site-header {
+    height: 76px;
+    background: rgba(255, 250, 244, 0.97);
+    border-bottom: 1px solid rgba(235, 117, 34, 0.12);
+    position: relative;
+    z-index: 10;
+}
+
+.header-inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--orange);
+    flex-shrink: 0;
+}
+
+.brand-mark {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border: 3px solid var(--orange);
+    border-radius: 50% 50% 45% 45%;
+    font-size: 25px;
+    font-weight: 700;
+    transform: rotate(-8deg);
+}
+
+.brand-name {
+    font-size: 31px;
+    line-height: 1;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-left: auto;
+}
+
+.nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    border-radius: 28px;
+    color: #292522;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: var(--orange);
+    color: var(--white);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-left: 10px;
+}
+
+.login-button {
+    min-height: 40px;
+    padding: 9px 18px;
+    border: 1px solid var(--orange);
+    border-radius: 25px;
+    color: var(--orange-dark);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.login-button:hover {
+    background: var(--orange-light);
+}
+
+.signup-button {
+    min-height: 40px;
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: white;
+    background: linear-gradient(110deg, #ff831c, #ff5900);
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: 0 5px 12px rgba(255, 105, 13, 0.15);
+}
+
+.signup-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(255, 105, 13, 0.23);
+}
+
+/* ================= COMMON SECTION TEXT ================= */
+
+.section-kicker {
+    margin-bottom: 5px;
+    color: #c96a2b;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.heading-underline {
+    display: block;
+    width: 92px;
+    height: 4px;
+    margin-top: 7px;
+    border-radius: 5px;
+    background: var(--orange);
+    transform: skewX(-25deg);
+}
+
+/* ================= HOME PAGE HERO ================= */
+
+.hero {
+    min-height: 345px;
+    overflow: hidden;
+    position: relative;
+    background:
+        radial-gradient(circle at 4% 8%, rgba(255, 192, 112, 0.24), transparent 20%),
+        linear-gradient(105deg, #fff7ed 0%, #fff0df 56%, #ffb14b 100%);
+}
+
+.hero-inner {
+    min-height: 345px;
+    display: grid;
+    grid-template-columns: 49% 51%;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-copy {
+    padding: 27px 0 34px 18px;
+    position: relative;
+    z-index: 2;
+}
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 13px;
+    padding: 7px 15px;
+    border-radius: 20px;
+    color: #d95300;
+    background: #ffe0c3;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    max-width: 670px;
+    color: #24211f;
+    font-size: clamp(35px, 4vw, 57px);
+    line-height: 1.13;
+    font-weight: 800;
+    letter-spacing: -2.1px;
+}
+
+.hero h1 span {
+    color: var(--orange);
+}
+
+.hero-description {
+    margin-top: 15px;
+    color: #514a45;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    margin-top: 24px;
+}
+
+.button {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 0 22px;
+    border: 0;
+    border-radius: 28px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.button-primary {
+    color: white;
+    background: linear-gradient(110deg, #ff831c, #ff5900);
+    box-shadow: 0 5px 12px rgba(255, 105, 13, 0.15);
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(255, 105, 13, 0.23);
+}
+
+.hero-visual {
+    min-height: 345px;
+    height: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-orange-shape {
+    position: absolute;
+    width: 110%;
+    height: 118%;
+    right: -18%;
+    top: -8%;
+    background: linear-gradient(135deg, #ff9e22, #ff690d);
+    border-radius: 48% 0 0 48%;
+    transform: rotate(-2deg);
+}
+
+.hero-food-image {
+    position: relative;
+    z-index: 1;
+    width: 108%;
+    max-width: none;
+    height: 330px;
+    object-fit: cover;
+    object-position: center 53%;
+    border-radius: 48% 0 0 48%;
+    filter: drop-shadow(0 15px 18px rgba(75, 37, 10, 0.2));
+}
+
+.hero-sticker {
+    position: absolute;
+    z-index: 3;
+    top: 32px;
+    right: 4%;
+    color: #fff8ef;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-style: italic;
+    line-height: 1.25;
+    transform: rotate(-7deg);
+}
+
+/* ================= CUISINE CATEGORIES ================= */
+
+.cuisine-section {
+    padding: 18px 0;
+    background: #fffdfb;
+}
+
+.cuisine-grid {
+    display: grid;
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+    gap: 11px;
+}
+
+.cuisine-card {
+    min-width: 0;
+    min-height: 91px;
+    padding: 9px 5px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    border: 1px solid #f7eee5;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #fff9f2, #fff2e5);
+    box-shadow: 0 3px 10px rgba(65, 42, 22, 0.035);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cuisine-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+}
+
+.cuisine-card img {
+    width: 61px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.cuisine-card > span:last-child {
+    color: #332b26;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* ================= HOME RESTAURANTS ================= */
+
+.restaurants-section {
+    padding: 20px 0 30px;
+    background: #fffdfb;
+}
+
+.section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    color: #26221f;
+    font-size: 27px;
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.view-all {
+    margin-bottom: 5px;
+    color: var(--orange-dark);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.view-all:hover {
+    text-decoration: underline;
+}
+
+/* ================= RESTAURANT CARDS ================= */
+
+.restaurant-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 19px;
+}
+
+.restaurant-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #f0e8e0;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 5px 13px rgba(49, 33, 19, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(49, 33, 19, 0.13);
+}
+
+.restaurant-image-link {
+    height: 175px;
+    display: block;
+    position: relative;
+    overflow: hidden;
+    background: #f4e5d6;
+}
+
+.restaurant-image-link img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.restaurant-card:hover .restaurant-image-link img {
+    transform: scale(1.06);
+}
+
+.discount-badge,
+.rating-badge {
+    position: absolute;
+    top: 10px;
+    display: inline-flex;
+    align-items: center;
+    min-height: 25px;
+    padding: 3px 10px;
+    border-radius: 15px;
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.16);
+}
+
+.discount-badge {
+    left: 10px;
+    background: linear-gradient(110deg, #ff790e, #f34d00);
+}
+
+.rating-badge {
+    right: 10px;
+    background: rgba(31, 29, 27, 0.88);
+    color: #ffe35b;
+    font-size: 11px;
+}
+
+.restaurant-info {
+    padding: 13px 14px 15px;
+}
+
+.restaurant-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 7px;
+}
+
+.restaurant-title-row h3 {
+    overflow: hidden;
+    color: #25211e;
+    font-size: 16px;
+    font-weight: 700;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.price {
+    color: #f15c08;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.restaurant-type {
+    margin-top: 4px;
+    color: #77706a;
+    font-size: 12px;
+}
+
+.restaurant-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+    margin-top: 10px;
+    color: #5d5752;
+    font-size: 11px;
+}
+
+.restaurant-meta span {
+    white-space: nowrap;
+}
+
+.tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.tag-row span {
+    padding: 4px 9px;
+    border-radius: 12px;
+    color: #b94c08;
+    background: #fff0e2;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.view-menu-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 39px;
+    margin-top: 14px;
+    border-radius: 22px;
+    color: white;
+    background: var(--orange);
+    font-size: 12px;
+    font-weight: 600;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.view-menu-button:hover {
+    background: var(--orange-dark);
+    transform: translateY(-2px);
+}
+
+/* ================= HOME BENEFITS ================= */
+
+.benefits-section {
+    padding: 0 0 20px;
+    background: #fffdfb;
+}
+
+.benefits-bar {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 16px;
+    padding: 12px 20px;
+    border: 1px solid #ffead8;
+    border-radius: 40px;
+    background: linear-gradient(100deg, #fff0df, #fff8ef, #ffead7);
+}
+
+.benefit-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    flex: 1;
+}
+
+.benefit-icon {
+    min-width: 38px;
+    color: var(--orange);
+    font-size: 29px;
+    text-align: center;
+}
+
+.benefit-item h3 {
+    color: #302923;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.benefit-item p {
+    color: #82776e;
+    font-size: 10px;
+}
+
+.benefit-divider {
+    width: 1px;
+    height: 37px;
+    background: #ff9a50;
+}
+
+/* =========================================================
+   RESTAURANTS.JSP PAGE
+   ========================================================= */
+
+/* ================= RESTAURANTS HERO ================= */
+
+.restaurants-hero {
+    min-height: 245px;
+    padding: 22px 0 40px;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 85% 25%, rgba(255, 165, 74, 0.25), transparent 25%),
+        linear-gradient(110deg, #fff7ed, #ffedda);
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #81766d;
+    font-size: 12px;
+}
+
+.breadcrumb a {
+    color: var(--orange-dark);
+    font-weight: 600;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.restaurants-hero-content {
+    padding-top: 35px;
+}
+
+.restaurants-hero h1 {
+    color: #25211e;
+    font-size: clamp(30px, 4vw, 46px);
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: -1.3px;
+}
+
+.restaurants-hero-content p:not(.section-kicker) {
+    max-width: 620px;
+    margin-top: 10px;
+    color: #71665d;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* ================= ALL RESTAURANTS ================= */
+
+.all-restaurants-section {
+    padding: 42px 0 55px;
+    background: #fffdfb;
+}
+
+.restaurant-page-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.restaurant-page-heading h2 {
+    color: #26221f;
+    font-size: 29px;
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.restaurant-count {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 18px;
+    border: 1px solid #ffe3cc;
+    border-radius: 30px;
+    color: #76675a;
+    background: #fff5ea;
+    font-size: 12px;
+}
+
+.restaurant-count strong {
+    color: var(--orange-dark);
+    font-size: 20px;
+}
+
+/* ================= FILTERS ================= */
+
+.restaurant-filter {
+    margin-bottom: 30px;
+    padding: 20px 22px;
+    border: 1px solid #f3e6d9;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 4px 14px rgba(49, 33, 19, 0.045);
+}
+
+.filter-heading {
+    margin-bottom: 14px;
+    color: #302923;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.filter-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filter-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    padding: 0 17px;
+    border: 1px solid #f1dfce;
+    border-radius: 22px;
+    color: #65594f;
+    background: #fffaf5;
+    font-size: 12px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.filter-chip:hover,
+.filter-chip.active {
+    border-color: var(--orange);
+    color: white;
+    background: var(--orange);
+}
+
+/* ================= EMPTY STATE ================= */
+
+.no-restaurants {
+    grid-column: 1 / -1;
+    padding: 55px 20px;
+    border: 1px dashed #efc8a8;
+    border-radius: 15px;
+    background: #fff8f0;
+    text-align: center;
+}
+
+.no-restaurants h3 {
+    color: #302923;
+    font-size: 20px;
+}
+
+.no-restaurants p {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* ================= BOTTOM BANNER ================= */
+
+.restaurant-bottom-banner {
+    padding: 38px 0;
+    background: linear-gradient(110deg, #fff0df, #ffdfbd);
+}
+
+.bottom-banner-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.bottom-banner-content h2 {
+    color: #29221d;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.bottom-banner-content p:not(.section-kicker) {
+    max-width: 650px;
+    margin-top: 8px;
+    color: #71665d;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.banner-button {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 0 25px;
+    border-radius: 25px;
+    color: white;
+    background: linear-gradient(110deg, #ff831c, #ff5900);
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: 0 5px 12px rgba(255, 105, 13, 0.18);
+    transition: transform 0.2s ease;
+}
+
+.banner-button:hover {
+    transform: translateY(-3px);
+}
+
+/* ================= FOOTER ================= */
+
+.site-footer {
+    color: #f9f5f0;
+    background:
+        radial-gradient(circle at 8% 20%, rgba(255, 111, 18, 0.12), transparent 17%),
+        #202020;
+}
+
+.footer-main {
+    min-height: 170px;
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr 1fr 0.8fr;
+    gap: 30px;
+    align-items: start;
+    padding-top: 30px;
+    padding-bottom: 28px;
+}
+
+.footer-brand .brand {
+    color: #ff8a22;
+}
+
+.footer-brand .brand-mark {
+    border-color: #ff8a22;
+}
+
+.footer-brand .brand-name {
+    color: #ff8a22;
+}
+
+.footer-brand p {
+    max-width: 240px;
+    margin-top: 13px;
+    color: #d7d1cb;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+}
+
+.footer-column h3 {
+    margin-bottom: 5px;
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.footer-column > a {
+    color: #d7d1cb;
+    font-size: 11px;
+    transition: color 0.2s ease;
+}
+
+.footer-column > a:hover,
+.footer-bottom a:hover {
+    color: #ff8a22;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 5px;
+}
+
+.social-links a {
+    width: 31px;
+    height: 31px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: #24211f;
+    background: #fff5e9;
+    font-size: 11px;
+    font-weight: 700;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.social-links a:hover {
+    color: white;
+    background: var(--orange);
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+.footer-bottom-inner {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    color: #cfc8c1;
+    font-size: 10px;
+}
+
+.footer-bottom-inner div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-bottom a {
+    transition: color 0.2s ease;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1150px) {
+    .container {
+        width: min(100% - 6%, 1100px);
+    }
+
+    .header-inner {
+        gap: 12px;
+    }
+
+    .brand-name {
+        font-size: 27px;
+    }
+
+    .main-nav {
+        gap: 2px;
+    }
+
+    .nav-link {
+        padding: 10px 11px;
+        font-size: 11px;
+    }
+
+    .restaurant-grid {
+        gap: 13px;
+    }
+}
+
+@media (max-width: 900px) {
+    .site-header {
+        height: 70px;
+    }
+
+    .main-nav {
+        display: none;
+    }
+
+    .header-actions {
+        margin-left: auto;
+    }
+
+    .hero-inner {
+        grid-template-columns: 1fr 0.9fr;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .cuisine-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .restaurant-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .restaurant-image-link {
+        height: 190px;
+    }
+
+    .benefits-bar {
+        flex-wrap: wrap;
+        border-radius: 25px;
+    }
+
+    .benefit-item {
+        flex: 1 1 40%;
+        justify-content: flex-start;
+        padding-left: 7%;
+    }
+
+    .benefit-divider {
+        display: none;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: calc(100% - 32px);
+    }
+
+    .site-header {
+        height: 64px;
+    }
+
+    .brand-mark {
+        width: 37px;
+        height: 37px;
+        font-size: 21px;
+    }
+
+    .brand-name {
+        font-size: 25px;
+    }
+
+    .header-actions {
+        gap: 7px;
+    }
+
+    .login-button,
+    .signup-button {
+        min-height: 36px;
+        padding: 8px 12px;
+        font-size: 10px;
+    }
+
+    .hero-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-copy {
+        padding: 35px 0 10px;
+    }
+
+    .hero h1 {
+        font-size: clamp(34px, 9vw, 45px);
+        letter-spacing: -1.4px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-buttons {
+        gap: 18px;
+        margin-top: 19px;
+    }
+
+    .hero-visual {
+        min-height: 230px;
+    }
+
+    .hero-food-image {
+        width: 100%;
+        height: 220px;
+    }
+
+    .cuisine-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    .cuisine-card {
+        min-height: 86px;
+    }
+
+    .section-heading h2 {
+        font-size: 22px;
+    }
+
+    .restaurant-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .restaurant-image-link {
+        height: 200px;
+    }
+
+    .restaurant-info {
+        padding: 13px;
+    }
+
+    .restaurant-title-row h3 {
+        font-size: 16px;
+    }
+
+    .restaurant-type,
+    .restaurant-meta {
+        font-size: 11px;
+    }
+
+    .benefits-bar {
+        padding: 15px 12px;
+        gap: 14px 4px;
+    }
+
+    .benefit-item {
+        flex-basis: 48%;
+        gap: 8px;
+        padding-left: 2%;
+    }
+
+    .benefit-icon {
+        min-width: 28px;
+        font-size: 23px;
+    }
+
+    .benefit-item h3 {
+        font-size: 10px;
+    }
+
+    .benefit-item p {
+        font-size: 9px;
+    }
+
+    /* Restaurants page mobile */
+
+    .restaurants-hero {
+        min-height: 220px;
+        padding: 18px 0 30px;
+    }
+
+    .restaurants-hero-content {
+        padding-top: 28px;
+    }
+
+    .restaurants-hero h1 {
+        font-size: 31px;
+    }
+
+    .restaurants-hero-content p:not(.section-kicker) {
+        font-size: 12px;
+    }
+
+    .all-restaurants-section {
+        padding: 30px 0 38px;
+    }
+
+    .restaurant-page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .restaurant-page-heading h2 {
+        font-size: 24px;
+    }
+
+    .restaurant-count {
+        padding: 8px 14px;
+        font-size: 11px;
+    }
+
+    .restaurant-filter {
+        padding: 16px;
+        margin-bottom: 22px;
+    }
+
+    .filter-options {
+        gap: 8px;
+    }
+
+    .filter-chip {
+        min-height: 33px;
+        padding: 0 13px;
+        font-size: 10px;
+    }
+
+    .bottom-banner-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .bottom-banner-content h2 {
+        font-size: 23px;
+    }
+
+    .banner-button {
+        min-height: 42px;
+        font-size: 11px;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 18px;
+        padding-top: 27px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom-inner {
+        min-height: 55px;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        padding: 8px 0;
+        font-size: 8px;
+    }
+}
+
+
+
+
+
+
+
+
+/* ==========================================
+   FOODIE - SIGNUP PAGE
+   ========================================== */
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 20px;
+    background:
+        radial-gradient(circle at 10% 10%, rgba(255, 190, 112, 0.20), transparent 28%),
+        linear-gradient(135deg, #fff8ef 0%, #fff1e3 55%, #ffe4c7 100%);
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* SIGNUP PAGE MAIN CONTAINER */
+
+.auth-page .auth-container {
+    width: min(1180px, calc(100% - 60px));
+    max-width: 1180px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.auth-main {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 0;
+}
+/* Logo */
+
+.auth-container .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 24px;
+    color: #29231f;
+    font-size: 27px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.logo-icon {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    color: #fff;
+    background: linear-gradient(135deg, #ff831c, #ff5900);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.logo-dot {
+    color: #ff690d;
+}
+
+/* Signup Card */
+
+.auth-card {
+    width: 100%;
+    padding: 35px 38px;
+    border: 1px solid #f2e4d7;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 12px 35px rgba(74, 46, 23, 0.10);
+}
+
+/* Heading */
+
+.auth-heading {
+    margin-bottom: 27px;
+    text-align: center;
+}
+
+.auth-heading h1 {
+    margin-bottom: 8px;
+    color: #29231f;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.auth-heading p {
+    color: #81766d;
+    font-size: 14px;
+}
+
+/* Form */
+
+.auth-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: #42372f;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #e9ddd2;
+    border-radius: 9px;
+    outline: none;
+    color: #332b26;
+    background: #fffdfb;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    transition: 0.2s ease;
+    box-sizing: border-box;
+}
+
+.form-group input {
+    height: 45px;
+}
+
+.form-group textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #aaa09a;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #ff831c;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(255, 131, 28, 0.10);
+}
+
+/* Signup Button */
+
+.auth-submit {
+    width: 100%;
+    min-height: 47px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 9px;
+    color: #fff;
+    background: linear-gradient(110deg, #ff831c, #ff5900);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.auth-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 16px rgba(255, 105, 13, 0.25);
+}
+
+/* Login Link */
+
+.auth-footer {
+    margin-top: 23px;
+    padding-top: 19px;
+    border-top: 1px solid #f1e8df;
+    text-align: center;
+}
+
+.auth-footer p {
+    color: #81766d;
+    font-size: 13px;
+}
+
+.auth-footer a {
+    margin-left: 4px;
+    color: #ed5d09;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.auth-footer a:hover {
+    color: #a93e00;
+    text-decoration: underline;
+}
+
+/* Back to Home */
+
+.back-home {
+    margin-top: 22px;
+    color: #b75a19;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.back-home:hover {
+    color: #e95705;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+    .auth-page {
+        padding: 25px 15px;
+    }
+
+    .auth-card {
+        padding: 27px 22px;
+        border-radius: 16px;
+    }
+
+    .auth-heading h1 {
+        font-size: 26px;
+    }
+
+    .auth-container .logo {
+        font-size: 24px;
+    }
+
+    .logo-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 19px;
+    }
+}
+
+
+
+
+
+
+
+/* =====================================================
+   FOODIE SIGNUP PAGE
+   ===================================================== */
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(120deg, #fff8ef, #ffead6);
+    font-family: "DM Sans", Arial, sans-serif;
+}
+
+/* HEADER */
+
+.auth-page .site-header {
+    width: 100%;
+    height: 78px;
+    flex-shrink: 0;
+    background: rgba(255, 255, 255, 0.92);
+    border-bottom: 1px solid #f2dfcc;
+}
+
+.auth-page .navbar {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #25211e;
+    font-size: 27px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.logo-icon {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    color: white;
+    background: #ff690d;
+    border-radius: 11px;
+    font-size: 23px;
+}
+
+.logo-dot {
+    color: #ff690d;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #51483f;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #ff690d;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.account-text {
+    color: #71675e;
+    font-size: 13px;
+}
+
+.btn {
+    min-height: 43px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 23px;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn-primary {
+    color: #fff;
+    background: linear-gradient(110deg, #ff831c, #ff5900);
+    box-shadow: 0 5px 12px rgba(255, 105, 13, 0.16);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(255, 105, 13, 0.24);
+}
+
+/* MAIN LAYOUT */
+
+.auth-main {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 55px 0;
+}
+
+.auth-container {
+    width: min(1180px, calc(100% - 60px));
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    align-items: center;
+    gap: 75px;
+}
+
+/* LEFT VISUAL SECTION */
+
+.auth-visual {
+    width: 100%;
+    max-width: 550px;
+}
+
+.auth-visual .eyebrow,
+.auth-heading .eyebrow {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 7px 13px;
+    border-radius: 20px;
+    color: #d95300;
+    background: #ffe0c3;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.auth-visual h1 {
+    margin-bottom: 17px;
+    color: #28221e;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(38px, 4vw, 54px);
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.auth-visual h1 span {
+    display: block;
+    color: #ff690d;
+}
+
+.auth-visual > p {
+    max-width: 470px;
+    margin-bottom: 25px;
+    color: #71675e;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.auth-visual-image {
+    width: 100%;
+    height: 285px;
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(75, 43, 18, 0.12);
+}
+
+.auth-visual-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.auth-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.auth-benefits div {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: #51483f;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.auth-benefits div span {
+    width: 23px;
+    height: 23px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: #fff;
+    background: #ff690d;
+    font-size: 13px;
+}
+
+/* FORM SECTION */
+
+.auth-form-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 470px;
+    padding: 35px 38px;
+    border: 1px solid #f1e4d8;
+    border-radius: 17px;
+    background: #fff;
+    box-shadow: 0 15px 40px rgba(74, 43, 18, 0.12);
+}
+
+.auth-heading {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.auth-heading .eyebrow {
+    margin-bottom: 10px;
+}
+
+.auth-heading h2 {
+    margin-bottom: 7px;
+    color: #28221e;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 29px;
+    font-weight: 800;
+}
+
+.auth-heading p {
+    color: #81766c;
+    font-size: 13px;
+}
+
+/* FORM INPUTS */
+
+.auth-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group label {
+    color: #39312b;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    min-height: 45px;
+    padding: 11px 13px;
+    border: 1px solid #e9d8c9;
+    border-radius: 7px;
+    outline: none;
+    color: #332b25;
+    background: #fffdfb;
+    font-family: inherit;
+    font-size: 13px;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+.form-group textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #ff831c;
+    box-shadow: 0 0 0 3px rgba(255, 105, 13, 0.10);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #aaa097;
+    font-size: 12px;
+}
+
+.form-group small {
+    color: #8a7c70;
+    font-size: 11px;
+}
+
+/* ROLE SELECT */
+
+.form-group select {
+    cursor: pointer;
+}
+
+/* CHECKBOX */
+
+.form-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.form-checkbox input {
+    width: 15px;
+    height: 15px;
+    accent-color: #ff690d;
+    cursor: pointer;
+}
+
+.form-checkbox label {
+    color: #61574e;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* SUBMIT BUTTON */
+
+.auth-submit {
+    width: 100%;
+    min-height: 48px;
+    margin-top: 5px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* SIGN IN LINK */
+
+.auth-switch {
+    margin-top: 20px;
+    color: #71675e;
+    font-size: 12px;
+    text-align: center;
+}
+
+.auth-switch a {
+    color: #f15c08;
+    font-weight: 700;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+
+.auth-footer {
+    width: 100%;
+    padding: 17px;
+    border-top: 1px solid #f0ddca;
+    background: rgba(255, 255, 255, 0.65);
+    text-align: center;
+}
+
+.auth-footer p {
+    color: #81766c;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+    .auth-container {
+        grid-template-columns: 1fr 0.9fr;
+        gap: 35px;
+    }
+
+    .auth-card {
+        padding: 28px 25px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 700px) {
+    .auth-page .site-header {
+        height: auto;
+        min-height: 70px;
+    }
+
+    .auth-page .navbar {
+        flex-wrap: wrap;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .account-text {
+        display: none;
+    }
+
+    .auth-main {
+        padding: 35px 0;
+    }
+
+    .auth-container {
+        width: calc(100% - 32px);
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .auth-visual {
+        max-width: 100%;
+    }
+
+    .auth-visual h1 {
+        font-size: 37px;
+    }
+
+    .auth-visual-image {
+        height: 220px;
+    }
+
+    .auth-form-section {
+        width: 100%;
+    }
+
+    .auth-card {
+        max-width: 500px;
+        padding: 28px 22px;
+    }
+}
+
+@media (max-width: 420px) {
+    .logo {
+        font-size: 23px;
+    }
+
+    .logo-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .auth-card {
+        padding: 25px 17px;
+    }
+}
+
+
+
+
+
+/* =====================================================
+   FOODIE SIGN IN PAGE
+   ===================================================== */
+
+.signin-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(120deg, #fff8ef, #ffead6);
+    font-family: "DM Sans", Arial, sans-serif;
+}
+
+/* HEADER */
+
+.signin-page .site-header {
+    width: 100%;
+    height: 78px;
+    flex-shrink: 0;
+    background: rgba(255, 255, 255, 0.92);
+    border-bottom: 1px solid #f2dfcc;
+}
+
+.signin-page .navbar {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.signin-page .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #25211e;
+    font-size: 27px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.signin-page .logo-icon {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    background: #ff690d;
+    border-radius: 11px;
+    font-size: 23px;
+}
+
+.signin-page .logo-dot {
+    color: #ff690d;
+}
+
+.signin-page .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.signin-page .nav-links a {
+    color: #51483f;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.signin-page .nav-links a:hover {
+    color: #ff690d;
+}
+
+.signin-page .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.signin-page .account-text {
+    color: #71675e;
+    font-size: 13px;
+}
+
+.signin-page .btn {
+    min-height: 43px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 23px;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.signin-page .btn-primary {
+    color: #fff;
+    background: linear-gradient(110deg, #ff831c, #ff5900);
+    box-shadow: 0 5px 12px rgba(255, 105, 13, 0.16);
+}
+
+.signin-page .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(255, 105, 13, 0.24);
+}
+
+/* MAIN LAYOUT */
+
+.signin-main {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 65px 0;
+}
+
+.signin-page .signin-container {
+    width: min(1180px, calc(100% - 60px));
+    max-width: 1180px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    align-items: center;
+    gap: 75px;
+}
+
+/* LEFT VISUAL */
+
+.signin-visual {
+    width: 100%;
+    max-width: 550px;
+}
+
+.signin-visual .eyebrow,
+.signin-heading .eyebrow {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 7px 13px;
+    border-radius: 20px;
+    color: #d95300;
+    background: #ffe0c3;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.signin-visual h1 {
+    margin-bottom: 17px;
+    color: #28221e;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(38px, 4vw, 54px);
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.signin-visual h1 span {
+    display: block;
+    color: #ff690d;
+}
+
+.signin-visual > p {
+    max-width: 470px;
+    margin-bottom: 25px;
+    color: #71675e;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.signin-visual-image {
+    width: 100%;
+    height: 285px;
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(75, 43, 18, 0.12);
+}
+
+.signin-visual-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.signin-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.signin-benefits div {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: #51483f;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.signin-benefits div span {
+    width: 23px;
+    height: 23px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: #fff;
+    background: #ff690d;
+    font-size: 13px;
+}
+
+/* SIGN IN CARD */
+
+.signin-form-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.signin-card {
+    width: 100%;
+    max-width: 470px;
+    padding: 42px 38px;
+    border: 1px solid #f1e4d8;
+    border-radius: 17px;
+    background: #fff;
+    box-shadow: 0 15px 40px rgba(74, 43, 18, 0.12);
+}
+
+.signin-heading {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.signin-heading .eyebrow {
+    margin-bottom: 12px;
+}
+
+.signin-heading h2 {
+    margin-bottom: 8px;
+    color: #28221e;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.signin-heading p {
+    color: #81766c;
+    font-size: 13px;
+}
+
+/* FORM */
+
+.signin-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.signin-form .form-group {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.signin-form .form-group label {
+    color: #39312b;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.signin-form .form-group input {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border: 1px solid #e9d8c9;
+    border-radius: 7px;
+    outline: none;
+    color: #332b25;
+    background: #fffdfb;
+    font-family: inherit;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.signin-form .form-group input:focus {
+    border-color: #ff831c;
+    box-shadow: 0 0 0 3px rgba(255, 105, 13, 0.10);
+}
+
+.signin-form .form-group input::placeholder {
+    color: #aaa097;
+    font-size: 12px;
+}
+
+/* REMEMBER / FORGOT PASSWORD */
+
+.signin-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: -3px;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #61574e;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.remember-me input {
+    width: 15px;
+    height: 15px;
+    accent-color: #ff690d;
+}
+
+.forgot-password {
+    color: #f15c08;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+/* SUBMIT BUTTON */
+
+.signin-submit {
+    width: 100%;
+    min-height: 49px;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+/* SIGNUP LINK */
+
+.signin-switch {
+    margin-top: 23px;
+    color: #71675e;
+    font-size: 12px;
+    text-align: center;
+}
+
+.signin-switch a {
+    color: #f15c08;
+    font-weight: 700;
+}
+
+.signin-switch a:hover {
+    text-decoration: underline;
+}
+
+/* DIVIDER */
+
+.signin-divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+    color: #a3988e;
+    font-size: 11px;
+}
+
+.signin-divider::before,
+.signin-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #eee3d9;
+}
+
+/* BACK HOME */
+
+.signin-home-link {
+    text-align: center;
+}
+
+.signin-home-link a {
+    color: #71675e;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.signin-home-link a:hover {
+    color: #ff690d;
+}
+
+/* FOOTER */
+
+.signin-page .auth-footer {
+    width: 100%;
+    padding: 17px;
+    border-top: 1px solid #f0ddca;
+    background: rgba(255, 255, 255, 0.65);
+    text-align: center;
+}
+
+.signin-page .auth-footer p {
+    color: #81766c;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+
+    .signin-page .signin-container {
+        gap: 35px;
+    }
+
+    .signin-card {
+        padding: 32px 25px;
+    }
+
+    .signin-page .nav-links {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .signin-page .site-header {
+        height: auto;
+        min-height: 70px;
+    }
+
+    .signin-page .navbar {
+        flex-wrap: wrap;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .signin-page .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .signin-page .account-text {
+        display: none;
+    }
+
+    .signin-main {
+        padding: 35px 0;
+    }
+
+    .signin-page .signin-container {
+        width: calc(100% - 32px);
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .signin-visual {
+        max-width: 100%;
+    }
+
+    .signin-visual h1 {
+        font-size: 37px;
+    }
+
+    .signin-visual-image {
+        height: 220px;
+    }
+
+    .signin-card {
+        max-width: 500px;
+        padding: 30px 22px;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .signin-page .logo {
+        font-size: 23px;
+    }
+
+    .signin-page .logo-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .signin-page .nav-links {
+        gap: 12px;
+    }
+
+    .signin-page .nav-links a {
+        font-size: 12px;
+    }
+
+    .signin-card {
+        padding: 25px 17px;
+    }
+
+    .signin-options {
+        flex-wrap: wrap;
+    }
+}

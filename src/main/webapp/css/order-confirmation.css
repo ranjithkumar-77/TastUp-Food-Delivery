@@ -1,0 +1,468 @@
+@charset "UTF-8";
+
+/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #faf9f6;
+    color: #252525;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* HEADER */
+.site-header {
+    background: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+    padding: 18px 7%;
+}
+
+.header-container {
+    max-width: 1250px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #252525;
+}
+
+.logo span {
+    color: #ef6b35;
+}
+
+.main-nav {
+    display: flex;
+    gap: 35px;
+}
+
+.main-nav a {
+    color: #555;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.main-nav a:hover {
+    color: #ef6b35;
+}
+
+.profile-link {
+    background: #fff1e9;
+    color: #ef6b35;
+    padding: 11px 20px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* MAIN */
+.confirmation-section {
+    padding: 65px 20px 80px;
+}
+
+.confirmation-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+
+/* SUCCESS CARD */
+.success-card {
+    text-align: center;
+    background: #ffffff;
+    padding: 55px 35px;
+    border-radius: 22px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.045);
+    border: 1px solid #f0eee9;
+}
+
+.success-icon {
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    background: #e5f8eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 8px solid #f3fcf5;
+}
+
+.success-icon svg {
+    width: 40px;
+    height: 40px;
+    fill: none;
+    stroke: #20a45a;
+    stroke-width: 2.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.success-label {
+    color: #20a45a;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.success-card h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.success-card h1 span {
+    color: #ef6b35;
+}
+
+.success-message {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 550px;
+    margin: auto;
+}
+
+.order-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #eaf8ee;
+    color: #209650;
+    padding: 11px 20px;
+    border-radius: 30px;
+    margin-top: 25px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.order-badge span {
+    font-size: 16px;
+}
+
+
+/* COMMON CARDS */
+.order-details-card,
+.tracking-card {
+    background: #ffffff;
+    border: 1px solid #f0eee9;
+    border-radius: 18px;
+    padding: 30px;
+    margin-top: 25px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.035);
+}
+
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.eyebrow {
+    color: #ef6b35;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    margin-bottom: 8px;
+}
+
+.card-heading h2,
+.tracking-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+}
+
+.order-icon {
+    width: 48px;
+    height: 48px;
+    background: #fff1e9;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+
+/* ORDER INFO */
+.order-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.info-box {
+    background: #faf9f6;
+    padding: 17px;
+    border-radius: 12px;
+}
+
+.info-box span {
+    display: block;
+    color: #888;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.info-box strong {
+    font-size: 14px;
+    color: #292929;
+}
+
+.info-box .status {
+    color: #209650;
+}
+
+.total-row {
+    border-top: 1px dashed #dddddd;
+    margin-top: 25px;
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.total-row span {
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.total-row strong {
+    font-size: 25px;
+    color: #ef6b35;
+}
+
+
+/* TRACKING */
+.tracking-description {
+    color: #888;
+    font-size: 13px;
+    margin-top: 8px;
+    margin-bottom: 30px;
+}
+
+.tracking-steps {
+    padding-left: 5px;
+}
+
+.tracking-step {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.tracking-icon {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #f1f1f1;
+    color: #777;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.tracking-step.completed .tracking-icon {
+    background: #e5f8eb;
+    color: #209650;
+}
+
+.tracking-text strong {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.tracking-text small {
+    color: #999;
+    font-size: 12px;
+}
+
+.tracking-line {
+    height: 27px;
+    width: 2px;
+    background: #e6e6e6;
+    margin-left: 20px;
+}
+
+
+/* THANK YOU */
+.thank-you-card {
+    background: #ff7a00 !important;
+    color: #ffffff !important;
+    display: block;
+    visibility: visible;
+    opacity: 1;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.thank-you-content {
+    display: block;
+    visibility: visible;
+    opacity: 1;
+}
+.thank-you-content h2,
+.thank-you-content p,
+.thank-you-content .food-emoji {
+    color: #ffffff !important;
+}
+
+/* BUTTONS */
+.confirmation-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 25px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #ef6b35;
+    color: #ffffff;
+    box-shadow: 0 6px 15px rgba(239, 107, 53, 0.2);
+}
+
+.primary-btn:hover {
+    background: #d95524;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    background: #ffffff;
+    border: 1px solid #dedede;
+    color: #333;
+}
+
+.secondary-btn:hover {
+    border-color: #ef6b35;
+    color: #ef6b35;
+}
+
+.support-text {
+    text-align: center;
+    margin-top: 25px;
+    color: #888;
+    font-size: 13px;
+}
+
+.support-text a {
+    color: #ef6b35;
+    font-weight: 700;
+}
+
+
+/* FOOTER */
+.site-footer {
+    text-align: center;
+    padding: 35px 20px;
+    background: #ffffff;
+    border-top: 1px solid #eeeeee;
+}
+
+.site-footer .logo {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.site-footer p {
+    color: #888;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.site-footer .copyright {
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+
+    .header-container {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .success-card {
+        padding: 40px 20px;
+    }
+
+    .success-card h1 {
+        font-size: 30px;
+    }
+
+    .order-details-card,
+    .tracking-card {
+        padding: 22px;
+    }
+
+    .order-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .confirmation-actions {
+        flex-direction: column;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .profile-link {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .success-card h1 {
+        font-size: 27px;
+    }
+}

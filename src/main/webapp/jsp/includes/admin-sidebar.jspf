@@ -1,0 +1,56 @@
+
+<aside class="admin-sidebar">
+
+    <div class="admin-brand">
+        <span class="admin-brand-mark">T</span>
+        <span>TestUp Admin</span>
+    </div>
+
+    <nav class="admin-nav">
+
+        <a class="<%=request.getRequestURI().endsWith("/admin-dashboard.jsp") ? "active" : ""%>"
+           href="<%=request.getContextPath()%>/jsp/admin/admin-dashboard.jsp">
+            Dashboard
+        </a>
+
+        <a class="<%=request.getRequestURI().contains("manage-restaurants")
+            || request.getRequestURI().contains("add-restaurant")
+            || request.getRequestURI().contains("edit-restaurant") ? "active" : ""%>"
+           href="<%=request.getContextPath()%>/jsp/admin/manage-restaurants.jsp">
+            Restaurants
+        </a>
+
+        <a class="<%=request.getRequestURI().contains("manage-menu")
+            || request.getRequestURI().contains("add-menu-item")
+            || request.getRequestURI().contains("edit-menu-item") ? "active" : ""%>"
+           href="<%=request.getContextPath()%>/jsp/admin/manage-menu.jsp">
+            Menu Management
+        </a>
+
+        <a class="<%=request.getRequestURI().contains("manage-orders")
+            || request.getRequestURI().contains("order-details")
+            || request.getRequestURI().contains("customer-order-history") ? "active" : ""%>"
+           href="<%=request.getContextPath()%>/jsp/admin/manage-orders.jsp">
+            Orders
+        </a>
+
+        <a class="<%=request.getRequestURI().contains("manage-customers")
+            || request.getRequestURI().contains("customer-details") ? "active" : ""%>"
+           href="<%=request.getContextPath()%>/jsp/admin/manage-customers.jsp">
+            Customers
+        </a>
+
+        <a class="<%=request.getRequestURI().endsWith("/admin-profile.jsp") ? "active" : ""%>"
+           href="<%=request.getContextPath()%>/jsp/admin/admin-profile.jsp">
+            Admin Profile
+        </a>
+
+    </nav>
+
+    <div class="admin-sidebar-bottom">
+        <a href="<%=request.getContextPath()%>/logout">
+            Logout
+        </a>
+    </div>
+
+</aside>

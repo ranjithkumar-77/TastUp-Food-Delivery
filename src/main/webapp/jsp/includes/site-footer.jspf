@@ -1,0 +1,45 @@
+<footer class="app-footer">
+	<div class="container footer-main app-footer-main">
+		<div class="footer-brand app-footer-brand">
+			<a href="<%=request.getContextPath()%>/home" class="app-brand">
+				<span class="app-brand-mark" aria-hidden="true">T</span>
+				<span class="app-brand-name">TastUp</span>
+			</a>
+			<p>Discover local restaurants and find something you'll love.</p>
+			<p>Good food, made easy.</p>
+		</div>
+
+		<div class="footer-column">
+			<h3>Explore Food</h3>
+			<a href="<%=request.getContextPath()%>/home">Home</a>
+			<a href="<%=request.getContextPath()%>/restaurants">Restaurants</a>
+			<a href="<%=request.getContextPath()%>/jsp/cart.jsp">My Cart</a>
+		</div>
+
+		<div class="footer-column">
+			<h3>My Account</h3>
+			<a href="<%=request.getContextPath()%>/my-orders">My Orders</a>
+			<a href="<%=request.getContextPath()%>/jsp/profile.jsp">My Profile</a>
+			<% if (session.getAttribute("user") == null) { %>
+			<a href="<%=request.getContextPath()%>/jsp/signin.jsp">Log in</a>
+			<a href="<%=request.getContextPath()%>/jsp/signup.jsp">Sign up</a>
+			<% } else { %>
+			<a href="<%=request.getContextPath()%>/logout">Log out</a>
+			<% } %>
+		</div>
+
+		<div class="footer-column">
+			<h3>Customer Support</h3>
+			<a href="mailto:support@tastup.com">support@tastup.com</a>
+			<a href="tel:+919876543210">+91 98765 43210</a>
+		</div>
+	</div>
+
+	<div class="footer-bottom">
+		<div class="container footer-bottom-inner">
+			<p>© 2026 TastUp. All rights reserved.</p>
+			<p>Good food brings people together.</p>
+		</div>
+	</div>
+</footer>
+<script defer src="<%=request.getContextPath()%>/js/site-shell.js"></script>

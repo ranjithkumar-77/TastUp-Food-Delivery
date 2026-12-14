@@ -1,0 +1,18 @@
+
+<%
+    response.setHeader("Cache-Control", "no-cache, no-store, must-revalidate");
+    response.setHeader("Pragma", "no-cache");
+    response.setDateHeader("Expires", 0);
+
+    com.model.User adminUser =
+        (com.model.User) session.getAttribute("user");
+
+    if (adminUser == null ||
+        !"Admin".equalsIgnoreCase(adminUser.getRole())) {
+
+        response.sendRedirect(
+            request.getContextPath() + "/jsp/signin.jsp"
+        );
+        return;
+    }
+%>

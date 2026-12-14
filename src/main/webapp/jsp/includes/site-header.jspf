@@ -1,0 +1,55 @@
+<%
+String appCurrentPath = request.getRequestURI();
+%>
+<link rel="stylesheet" href="<%=request.getContextPath()%>/css/tastup-template.css?v=20261212-5">
+<link rel="stylesheet" href="<%=request.getContextPath()%>/css/reference-match.css?v=20261212-5">
+<header class="app-header">
+	<div class="app-header-inner">
+		<a href="<%=request.getContextPath()%>/home" class="app-brand"
+			aria-label="TastUp home">
+			<span class="app-brand-mark" aria-hidden="true">T</span>
+			<span class="app-brand-name">TastUp</span>
+		</a>
+
+		<button class="mobile-menu app-menu-toggle" type="button"
+			aria-label="Open navigation" aria-expanded="false"
+			aria-controls="app-navigation">
+			<span class="app-menu-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+		</button>
+
+		<div class="app-header-content" id="app-navigation">
+			<nav class="app-nav" aria-label="Main navigation">
+				<a class="<%=appCurrentPath.endsWith("/home") ? "active" : ""%>"
+					href="<%=request.getContextPath()%>/home">Home</a>
+				<a class="<%=appCurrentPath.endsWith("/restaurants") || appCurrentPath.endsWith("/restaurant-menu") ? "active" : ""%>"
+					href="<%=request.getContextPath()%>/restaurants">Restaurants</a>
+				<a class="<%=appCurrentPath.endsWith("/cart.jsp") ? "active" : ""%>"
+					href="<%=request.getContextPath()%>/jsp/cart.jsp">My Cart</a>
+				<a class="<%=appCurrentPath.endsWith("/my-orders") ? "active" : ""%>"
+					href="<%=request.getContextPath()%>/my-orders">My Orders</a>
+				<a class="<%=appCurrentPath.endsWith("/profile.jsp") ? "active" : ""%>"
+					href="<%=request.getContextPath()%>/jsp/profile.jsp">Profile</a>
+			</nav>
+
+			<div class="app-header-actions">
+				<form class="app-search" action="<%=request.getContextPath()%>/restaurants"
+					method="get" role="search">
+					<label class="app-visually-hidden" for="app-restaurant-search">Search restaurants</label>
+					<input id="app-restaurant-search" type="search" name="search"
+						placeholder="Search restaurants">
+					<button type="submit" aria-label="Search">
+						<span class="app-search-icon" aria-hidden="true"></span>
+					</button>
+				</form>
+
+				<% if (session.getAttribute("user") == null) { %>
+				<a class="app-login-link" href="<%=request.getContextPath()%>/jsp/signin.jsp">Log in</a>
+				<a class="app-signup-link" href="<%=request.getContextPath()%>/jsp/signup.jsp">Sign up</a>
+				<% } else { %>
+				<a class="app-login-link app-account-link" href="<%=request.getContextPath()%>/jsp/profile.jsp">My account</a>
+				<a class="app-signup-link" href="<%=request.getContextPath()%>/logout">Log out</a>
+				<% } %>
+			</div>
+		</div>
+	</div>
+</header>
