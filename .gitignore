@@ -1,1 +1,35 @@
+# Build output
 /build/
+/bin/
+/target/
+/dist/
+*.class
+*.war
+*.ear
+
+# Eclipse / IDE
+.metadata/
+.idea/
+.vscode/
+*.iml
+
+# Logs and Tomcat-generated folders
+logs/
+work/
+temp/
+*.log
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+secrets/
+credentials*
+
+# OS files
+.DS_Store
+Thumbs.db
